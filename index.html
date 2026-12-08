@@ -1,0 +1,813 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Shree Shyam Dairy Farm | Fresh Dairy Products</title>
+    <meta name="description"
+        content="Shree Shyam Dairy Farm in Sardarshahar, Rajasthan. Enquire about milk, curd, paneer and ghee on WhatsApp.">
+    <meta name="theme-color" content="#064526">
+    <link rel="canonical" href="https://shreeshyamdairy.in/">
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Playfair+Display:wght@600;700&display=swap"
+        rel="stylesheet">
+    <style>
+        * {
+            box-sizing: border-box
+        }
+
+        html {
+            scroll-behavior: smooth
+        }
+
+        body {
+            margin: 0;
+            background: #fffaf0;
+            color: #143821;
+            font-family: 'DM Sans', sans-serif
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none
+        }
+
+        .top {
+            background: #063d27;
+            color: #f4ead0;
+            padding: 8px 3%;
+            font-size: 12px;
+            display: flex;
+            justify-content: space-between;
+            gap: 15px
+        }
+
+        .top b {
+            color: #e5bd4b
+        }
+
+        .nav {
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            background: #fffdf7f2;
+            backdrop-filter: blur(12px);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 12px 3%;
+            box-shadow: 0 4px 18px #102f2018
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-family: 'Playfair Display';
+            font-weight: 700;
+            color: #07502b;
+            font-size: 22px
+        }
+
+        .brand img {
+            width: 55px;
+            height: 46px;
+            object-fit: cover;
+            border-radius: 50%
+        }
+
+        .brand small {
+            display: block;
+            font: 9px 'DM Sans';
+            letter-spacing: .15em;
+            color: #777
+        }
+
+        .links {
+            display: flex;
+            gap: clamp(10px, 1.5vw, 23px);
+            font-size: 12px;
+            font-weight: 700
+        }
+
+        .links a:hover {
+            color: #b9932d
+        }
+
+        .order {
+            background: #07602e;
+            color: white;
+            border-radius: 25px;
+            padding: 13px 20px;
+            box-shadow: 0 5px 15px #123d2b22;
+            transition: .3s
+        }
+
+        .order:hover {
+            transform: translateY(-3px);
+            background: #c5a03d;
+            color: #17351e
+        }
+
+        .hero {
+            position: relative;
+            overflow: hidden;
+            background: #e9edce
+        }
+
+        .hero img {
+            display: block;
+            width: 100%;
+            height: auto;
+            max-height: 520px;
+            object-fit: cover
+        }
+
+        .hero .overlaybtn {
+            position: absolute;
+            left: 31%;
+            bottom: 8%;
+            background: #08602f;
+            color: white;
+            border-radius: 25px;
+            padding: 13px 24px;
+            font-weight: 700;
+            box-shadow: 0 8px 18px #0002;
+            animation: pulse 3s infinite
+        }
+
+        .trust {
+            width: 92%;
+            margin: -2px auto 25px;
+            position: relative;
+            z-index: 2;
+            background: #fff6dc;
+            border: 1px solid #e7d199;
+            border-radius: 15px;
+            box-shadow: 0 8px 22px #243a2016;
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            padding: 16px;
+            gap: 10px
+        }
+
+        .trust article {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            border-right: 1px solid #d6b75b
+        }
+
+        .trust article:last-child {
+            border: 0
+        }
+
+        .trust i {
+            font-size: 23px;
+            color: #0a6333;
+            font-style: normal
+        }
+
+        .trust b {
+            font-size: 12px
+        }
+
+        section {
+            padding: 45px 3%
+        }
+
+        .about {
+            display: grid;
+            grid-template-columns: 1.05fr 1fr 1fr;
+            gap: 24px;
+            align-items: center
+        }
+
+        .farm {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 12px;
+            box-shadow: 0 9px 25px #0002
+        }
+
+        .eyebrow {
+            font-size: 13px;
+            font-style: italic;
+            color: #b58d2c;
+            font-weight: 700
+        }
+
+        .heading {
+            font-family: 'Playfair Display';
+            font-size: clamp(28px, 3vw, 40px);
+            line-height: 1.12;
+            color: #07502b;
+            margin: 10px 0 15px
+        }
+
+        .copy {
+            font-size: 13px;
+            line-height: 1.8;
+            color: #556451
+        }
+
+        .ticks {
+            display: grid;
+            gap: 12px;
+            margin-top: 16px;
+            font-size: 12px;
+            font-weight: 700
+        }
+
+        .ticks span:before {
+            content: '✿';
+            color: #16703a;
+            margin-right: 9px
+        }
+
+        .products {
+            background: linear-gradient(#fff8e7, #f1efdf)
+        }
+
+        .head {
+            text-align: center;
+            margin-bottom: 30px
+        }
+
+        .cards {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+        .card {
+            background: #fffdf7;
+            border: 1px solid #e4d6b2;
+            border-radius: 13px;
+            overflow: hidden;
+            text-align: center;
+            box-shadow: 0 7px 18px #153a2018;
+            transition: .35s
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 17px 30px #153a2025
+        }
+
+        .card img {
+            width: 100%;
+            height: 295px;
+            object-fit: cover;
+            transition: .5s
+        }
+
+        .card:hover img {
+            transform: scale(1.07)
+        }
+
+        .info {
+            padding: 12px
+        }
+
+        .info h3 {
+            font: 700 19px 'Playfair Display';
+            margin: 3px;
+            color: #124c2b
+        }
+
+        .info p {
+            font-size: 11px;
+            color: #65715d
+        }
+
+        .info .order {
+            display: inline-block;
+            padding: 9px 16px;
+            font-size: 11px;
+            margin: 5px
+        }
+
+        .why {
+            background: #064526;
+            color: white
+        }
+
+        .whygrid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 35px;
+            align-items: center
+        }
+
+        .why .heading {
+            color: white
+        }
+
+        .why .copy {
+            color: #d8e5d8
+        }
+
+        .quote {
+            background: #fff7e6;
+            color: #153b21;
+            padding: 35px;
+            border-radius: 17px;
+            box-shadow: 0 12px 30px #0002
+        }
+
+        .stars {
+            color: #d3a42c;
+            letter-spacing: 4px
+        }
+
+        .quote h3 {
+            font: 700 29px 'Playfair Display';
+            margin: 18px 0
+        }
+
+        .quote p {
+            font-size: 13px;
+            line-height: 1.8;
+            color: #5b6957
+        }
+
+        .contact {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            align-items: center
+        }
+
+        .contactbox {
+            background: #fffdf7;
+            border: 1px solid #e4d6b2;
+            border-radius: 15px;
+            padding: 32px
+        }
+
+        .contactbox h3 {
+            font: 700 28px 'Playfair Display';
+            color: #07502b
+        }
+
+        .contactbox p {
+            font-size: 13px;
+            line-height: 1.8;
+            color: #596654
+        }
+
+        .contactbox b {
+            display: block;
+            font-size: 13px;
+            margin: 12px 0
+        }
+
+        .news {
+            background: #064526;
+            color: white;
+            padding: 22px 3%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px
+        }
+
+        .news h3 {
+            font: 700 23px 'Playfair Display';
+            margin: 0
+        }
+
+        .news p {
+            font-size: 11px;
+            color: #d2dfd3
+        }
+
+        footer {
+            background: #042d1a;
+            color: #dce6d9;
+            padding: 35px 3% 16px
+        }
+
+        .foot {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 25px
+        }
+
+        .foot h4 {
+            color: #e3bd4e;
+            font-size: 13px
+        }
+
+        .foot a,
+        .foot p {
+            display: block;
+            font-size: 11px;
+            line-height: 1.8;
+            color: #c3d1c3
+        }
+
+        .bottom {
+            border-top: 1px solid #ffffff22;
+            padding-top: 15px;
+            margin-top: 25px;
+            display: flex;
+            justify-content: space-between;
+            font-size: 10px;
+            color: #9db19f
+        }
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(25px);
+            transition: .75s
+        }
+         .card.reveal.show {
+    width: 31%;
+    float: left;
+}
+        .reveal.show {
+            opacity: 1;
+            transform: translateY(0)
+        }
+          
+        @keyframes pulse {
+
+            0%,
+            100% {
+                box-shadow: 0 0 0 0 #c6a03d55
+            }
+
+            50% {
+                box-shadow: 0 0 0 12px #c6a03d00
+            }
+        }
+
+        @media(max-width:900px) {
+            .links {
+                display: none
+            }
+
+            .about {
+                grid-template-columns: 1fr 1fr
+            }
+
+            .about>div:last-child {
+                grid-column: 1/-1
+            }
+
+            .cards {
+                grid-template-columns: repeat(3, 1fr)
+            }
+
+            .trust {
+                grid-template-columns: repeat(2, 1fr)
+            }
+
+            .trust article {
+                border: 0
+            }
+
+            .foot {
+                grid-template-columns: 1fr 1fr
+            }
+        }
+
+        @media(max-width:580px) {
+            .top {
+                font-size: 10px;
+                justify-content: center
+            }
+
+            .top span:last-child {
+                display: none
+            }
+
+            .brand {
+                font-size: 16px
+            }
+
+            .brand img {
+                width: 40px;
+                height: 38px
+            }
+
+            .nav {
+                padding: 10px 3%
+            }
+
+            .order {
+                padding: 10px 13px;
+                font-size: 11px
+            }
+
+            .hero img {
+                min-height: 220px;
+                object-fit: cover
+            }
+
+            .hero .overlaybtn {
+                left: 25%;
+                bottom: 5%;
+                font-size: 11px;
+                padding: 8px 14px
+            }
+
+            .trust {
+                padding: 12px;
+                gap: 12px
+            }
+
+            .trust b {
+                font-size: 10px
+            }
+
+            section {
+                padding: 35px 4%
+            }
+
+            .about,
+            .whygrid,
+            .contact {
+                grid-template-columns: 1fr
+            }
+
+            .about>div:last-child {
+                grid-column: auto
+            }
+
+            .farm {
+                height: 200px
+            }
+
+            .cards {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 10px
+            }
+
+            .card img {
+                height: 120px
+            }
+
+            .info {
+                padding: 8px
+            }
+
+            .info h3 {
+                font-size: 17px
+            }
+
+            .info .order {
+                padding: 8px 11px
+            }
+
+            .quote {
+                padding: 25px
+            }
+
+            .quote h3 {
+                font-size: 25px
+            }
+
+            .news {
+                flex-wrap: wrap
+            }
+
+            .foot {
+                grid-template-columns: 1fr 1fr
+            }
+
+            .bottom {
+                display: block;
+                line-height: 2
+            }
+        }
+
+        
+
+        /* Responsive refinements for phones and tablets */
+        .menu-toggle{display:none;border:0;background:#07502b;color:#fff;border-radius:10px;padding:10px 13px;font-size:20px;cursor:pointer}
+        @media(max-width:1000px){
+            .nav{gap:12px;flex-wrap:wrap}
+            .links{gap:12px;font-size:11px}
+            .brand{font-size:18px}
+            .brand img{width:45px;height:42px}
+            .nav>.order{padding:11px 14px;font-size:12px}
+            .trust{grid-template-columns:repeat(3,1fr)}
+            .trust article{border:0}
+            .about{grid-template-columns:1fr 1fr}
+            .about>div:last-child{grid-column:1/-1}
+            .cards{grid-template-columns:repeat(3,minmax(0,1fr))}
+        }
+        @media(max-width:720px){
+            .nav{position:sticky;display:grid;grid-template-columns:1fr auto auto;padding:10px 4%;gap:10px}
+            .brand{font-size:16px;line-height:1.05}
+            .brand img{width:40px;height:38px}
+            .brand small{font-size:8px}
+            .menu-toggle{display:block}
+            .links{display:none;grid-column:1/-1;flex-direction:column;align-items:stretch;gap:0;background:#fffdf7;border:1px solid #e6d9b9;border-radius:12px;padding:8px;box-shadow:0 8px 20px #0001}
+            .links.open{display:flex}
+            .links a{padding:12px 14px;border-bottom:1px solid #eee6d2}
+            .links a:last-child{border-bottom:0}
+            .nav>.order{font-size:11px;padding:10px 12px;white-space:nowrap}
+            .top{font-size:10px;justify-content:center;text-align:center;flex-wrap:wrap;padding:7px 4%}
+            .top span:last-child{display:none}
+            .hero img{width:100%;height:260px;object-fit:cover;object-position:center}
+            .hero .overlaybtn{left:50%;transform:translateX(-50%);bottom:7%;white-space:nowrap;padding:10px 17px;font-size:12px}
+            .trust{width:94%;grid-template-columns:1fr 1fr;padding:12px;gap:10px;margin-bottom:15px}
+            .trust article{justify-content:flex-start;gap:8px}
+            .trust b{font-size:10px}
+            .trust i{font-size:20px}
+            section{padding:34px 4%}
+            .about,.whygrid,.contact{grid-template-columns:1fr;gap:22px}
+            .about>div:last-child{grid-column:auto}
+            .farm{height:210px}
+            .heading{font-size:29px}
+            .copy{font-size:13px}
+            .cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+            .card img{height:125px}
+            .info{padding:10px}
+            .info h3{font-size:17px}
+            .info p{font-size:10px}
+            .info .order{font-size:10px;padding:9px 11px}
+            .quote{padding:24px}
+            .quote h3{font-size:25px}
+            .contactbox{padding:24px}
+            .news{flex-wrap:wrap;padding:20px 4%}
+            .news h3{font-size:20px}
+            .foot{grid-template-columns:1fr 1fr;gap:20px}
+            .bottom{display:flex;flex-direction:column;gap:6px;text-align:center;font-size:10px}
+        }
+        @media(max-width:380px){
+            .brand{font-size:14px}
+            .brand img{width:34px;height:34px}
+            .nav>.order{padding:9px 10px;font-size:10px}
+            .hero img{height:220px}
+            .cards{gap:8px}
+            .card img{height:105px}
+            .info .order{padding:8px 9px}
+            .trust{padding:9px}
+        }
+
+        @media(prefers-reduced-motion:reduce) {
+            * {
+                animation: none !important;
+                transition: none !important;
+                scroll-behavior: auto !important
+            }
+
+            .reveal {
+                opacity: 1;
+                transform: none
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="top"><span>☎ +91 80940 32687 &nbsp; | &nbsp; <b>WhatsApp Enquiries</b> &nbsp; | &nbsp; ⌖ Sardarshahar,
+            Rajasthan</span><span><b>॥ Radhe Radhe ॥</b></span></div>
+    <header class="nav"><a class="brand" href="#"><img src="assets/Shree Shyam Dairy Farm Logo-2.png" alt="Cow logo"><span>Shree
+                Shyam<br>Dairy Farm<small>PURE • FRESH • EVERYDAY</small></span></a>
+        <nav class="links"><a href="#">Home</a><a href="#about">About Us⌄</a><a href="#products">Our Products⌄</a><a
+                href="#farm">Our Farm</a><a href="#why">Why Us</a><a href="#reviews">Testimonials</a><a
+                href="#contact">Contact Us</a></nav><button class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" onclick="toggleMenu()">☰</button><a class="order"
+            href="https://wa.me/918094032687?text=Hello%20Shree%20Shyam%20Dairy%20Farm%2C%20I%20want%20to%20enquire.">🛒
+            Order Now</a>
+    </header>
+    <div class="hero" id="farm"><img src="assets/hero.webp"
+            alt="Shree Shyam Dairy Farm hero banner inspired by the selected design"><a class="overlaybtn"
+            href="#products">🛒 Explore Products →</a></div>
+    <div class="trust reveal">
+        <article><i>🌿</i><b>Family Dairy<br>Experience</b></article>
+        <article><i>✓</i><b>Product Details<br>Confirmed</b></article>
+        <article><i>🚚</i><b>Delivery Options<br>Enquire With Us</b></article>
+        <article><i>♥</i><b>Personal<br>Attention</b></article>
+        <article><i>☏</i><b>WhatsApp<br>Enquiries</b></article>
+    </div>
+    <section id="about">
+        <div class="about">
+            <div class="reveal"><img class="farm" src="assets/farm.webp" alt="Farm imagery from selected mockup"></div>
+            <div class="reveal">
+                <div class="eyebrow">About Us —</div>
+                <h2 class="heading">Shree Shyam Dairy Farm</h2>
+                <p class="copy">Our family has around 10 years of experience in dairy work. We bring that experience to
+                    a simple, personal service for customers looking for everyday dairy products. Contact us to confirm
+                    availability, price and delivery details.</p><a class="order"
+                    style="display:inline-block;margin-top:15px" href="#contact">Know More →</a>
+            </div>
+            <div class="reveal">
+                <div class="eyebrow">Our values</div>
+                <h2 class="heading">Goodness in Every Drop</h2>
+                <div class="ticks"><span>Family Dairy Experience</span><span>Product Information</span><span>Personal
+                        Attention</span><span>Everyday Dairy Essentials</span></div>
+            </div>
+        </div>
+    </section>
+    <section class="products" id="products">
+        <div class="head reveal">
+            <div class="eyebrow">✿ Our Premium Products ✿</div>
+            <h2 class="heading">Dairy favourites for your home</h2>
+            <p class="copy">Ask us about current availability, price, quantity and delivery.</p>
+        </div>
+        <div class="cards">
+            <div class="card reveal"><img src="assets/876653883745773832.jpg" alt="Fresh milk">
+                <div class="info">
+                    <h3>Fresh Milk</h3>
+                    <p>Everyday dairy essential</p><a class="order"
+                        href="https://wa.me/918094032687?text=Please%20share%20milk%20availability%20and%20price.">Buy /
+                        Enquire →</a>
+                </div>
+            </div>
+            <div class="card reveal"><img src="assets/Homemade Paneer Makhanwala Recipe For A Nutritious Lunch Meal.jpg" alt="Paneer">
+                <div class="info">
+                    <h3>Paneer</h3>
+                    <p>For home-style dishes</p><a class="order"
+                        href="https://wa.me/918094032687?text=Please%20share%20paneer%20availability%20and%20price.">Buy
+                        / Enquire →</a>
+                </div>
+            </div>
+            <div class="card reveal"><img src="assets/Revive_ healing by herbs 🌿.jpg" alt="Ghee">
+                <div class="info">
+                    <h3>Ghee</h3>
+                    <p>A traditional kitchen staple</p><a class="order"
+                        href="https://wa.me/918094032687?text=Please%20share%20ghee%20availability%20and%20price.">Buy /
+                        Enquire →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="why" id="why">
+        <div class="whygrid">
+            <div class="reveal">
+                <div class="eyebrow">Why Us</div>
+                <h2 class="heading">A family touch for your dairy needs.</h2>
+                <p class="copy">We value clear communication and helpful service. Message us to discuss products,
+                    current availability and delivery options for your area.</p>
+                <div class="ticks"><span>Around 10 years of family dairy experience</span><span>Availability and price
+                        confirmed directly</span><span>Easy WhatsApp enquiries</span></div>
+            </div>
+            <div class="quote reveal" id="reviews">
+                <div class="stars">✦ ✦ ✦ ✦ ✦</div>
+                <h3>“Everyday dairy products, with personal care.”</h3>
+                <p>We aim to make your enquiry simple and convenient. Contact us directly for current product and
+                    service details.</p>
+                <div class="eyebrow" style="margin-top:18px">— Shree Shyam Dairy Farm</div>
+            </div>
+        </div>
+    </section>
+    <section class="contact" id="contact">
+        <div class="reveal">
+            <div class="eyebrow">Contact Us</div>
+            <h2 class="heading">Your dairy enquiry<br>starts right here.</h2>
+            <p class="copy">Need milk, ghee, paneer, curd or buttermilk? Send us a WhatsApp message to check
+                availability and discuss your order.</p><a class="order" style="display:inline-block;margin-top:18px"
+                href="https://wa.me/918094032687?text=Hello%20Shree%20Shyam%20Dairy%20Farm%2C%20please%20share%20product%20details.">Chat
+                on WhatsApp →</a>
+        </div>
+        <div class="contactbox reveal">
+            <h3>Shree Shyam Dairy Farm</h3>
+            <p>Family dairy experience. Personal product enquiries and order coordination.</p><b>📍 Sardarshahar, Churu,
+                Rajasthan, India</b><b>☎ +91 80940 32687</b><b>💬 WhatsApp for product enquiries</b>
+        </div>
+    </section>
+    <div class="news">
+        <div>
+            <h3>✉ Stay in touch</h3>
+            <p>Message us for current product availability and details.</p>
+        </div><a class="order"
+            href="https://wa.me/918094032687?text=Please%20share%20your%20latest%20product%20details.">WhatsApp Us →</a>
+        <div>
+            <h3>Stay Healthy • Stay Happy</h3>
+            <p>Shree Shyam Dairy Farm · Rajasthan</p>
+        </div>
+    </div>
+    <footer>
+        <div class="foot">
+            <div><a class="brand" style="color:white" href="#">🐄 Shree Shyam Dairy Farm</a>
+                <p>Milk, ghee, paneer, curd and dairy essentials. Contact us to confirm availability and details.</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4><a href="#">Home</a><a href="#about">About Us</a><a href="#products">Our
+                    Products</a><a href="#contact">Contact Us</a>
+            </div>
+            <div>
+                <h4>Our Policies</h4><a href="privacy.html">Privacy Notice</a><a href="terms.html">Terms &
+                    Conditions</a>
+            </div>
+            <div>
+                <h4>Contact</h4><a href="https://wa.me/918094032687">WhatsApp</a><a href="#contact">Sardarshahar,
+                    Rajasthan</a>
+            </div>
+        </div>
+        <div class="bottom"><span>© 2026 Shree Shyam Dairy Farm. All rights
+                reserved.</span><span>shreeshyamdairy.in</span></div>
+    </footer>
+    <script>function toggleMenu(){const menu=document.querySelector(".links");const btn=document.querySelector(".menu-toggle");menu.classList.toggle("open");btn.setAttribute("aria-expanded",menu.classList.contains("open"));btn.textContent=menu.classList.contains("open")?"✕":"☰"}document.querySelectorAll(".links a").forEach(a=>a.addEventListener("click",()=>{document.querySelector(".links").classList.remove("open");document.querySelector(".menu-toggle").setAttribute("aria-expanded","false");document.querySelector(".menu-toggle").textContent="☰"}));const io = new IntersectionObserver(es => es.forEach(e => {if (e.isIntersecting) {e.target.classList.add('show'); io.unobserve(e.target)} }), {threshold: .12}); document.querySelectorAll('.reveal').forEach(x => io.observe(x));</script>
+</body>
+
+</html>
