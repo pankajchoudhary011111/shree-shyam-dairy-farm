@@ -10,13 +10,16 @@
     <meta property="og:locale" content="en_IN">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Shree Shyam Dairy Farm | Fresh Milk & Desi Ghee">
-    <meta name="twitter:description" content="Explore milk, curd, paneer and desi ghee membership plans from Shree Shyam Dairy Farm, Sardarshahar. WhatsApp to enquire.">
+    <meta name="twitter:description"
+        content="Explore milk, curd, paneer and desi ghee membership plans from Shree Shyam Dairy Farm, Sardarshahar. WhatsApp to enquire.">
     <title>Shree Shyam Dairy Farm Sardarshahar | Fresh Milk, Desi Ghee & Paneer</title>
-<meta name="description" content="Shree Shyam Dairy Farm, Sardarshahar, Rajasthan. Explore milk, paneer and desi ghee, regular customer membership packages, offers and delivery enquiries for Sardarshahar, Chandigarh and Mohali. Contact us on WhatsApp to confirm availability.">
+    <meta name="description"
+        content="Shree Shyam Dairy Farm, Sardarshahar, Rajasthan. Explore milk, paneer and desi ghee, regular customer membership packages, offers and delivery enquiries for Sardarshahar, Chandigarh and Mohali. Contact us on WhatsApp to confirm availability.">
     <meta property="og:title" content="Shree Shyam Dairy Farm | Sardarshahar">
-<meta property="og:description" content="Explore milk, curd, paneer and desi ghee. Contact Shree Shyam Dairy Farm on WhatsApp for product details and orders.">
-<meta property="og:url" content="https://shreeshyamdairy.in/">
-<meta property="og:type" content="website">
+    <meta property="og:description"
+        content="Explore milk, curd, paneer and desi ghee. Contact Shree Shyam Dairy Farm on WhatsApp for product details and orders.">
+    <meta property="og:url" content="https://shreeshyamdairy.in/">
+    <meta property="og:type" content="website">
     <link rel="canonical" href="https://shreeshyamdairy.in/">
     <link
         href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Playfair+Display:wght@600;700&display=swap"
@@ -246,7 +249,11 @@
             margin-bottom: 30px
         }
 
-        .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 22px;
+        }
 
         .card {
             background: #fffdf7;
@@ -431,15 +438,17 @@
             transform: translateY(25px);
             transition: .75s
         }
-         .card.reveal.show {
-    width: 31%;
-    float: left;
-}
+
+        .card.reveal.show {
+            width: 31%;
+            float: left;
+        }
+
         .reveal.show {
             opacity: 1;
             transform: translateY(0)
         }
-          
+
         @keyframes pulse {
 
             0%,
@@ -550,8 +559,8 @@
             }
 
             .cards {
-                grid-template-columns: repeat(2, 1fr);
-                gap: 10px
+                display: flex;
+                justify-content: space-between;
             }
 
             .card img {
@@ -592,70 +601,296 @@
             }
         }
 
-        
+
 
         /* Responsive refinements for phones and tablets */
-        .menu-toggle{display:none;border:0;background:#07502b;color:#fff;border-radius:10px;padding:10px 13px;font-size:20px;cursor:pointer}
-        @media(max-width:1000px){
-            .nav{gap:12px;flex-wrap:wrap}
-            .links{gap:12px;font-size:11px}
-            .brand{font-size:18px}
-            .brand img{width:45px;height:42px}
-            .nav>.order{padding:11px 14px;font-size:12px}
-            .trust{grid-template-columns:repeat(3,1fr)}
-            .trust article{border:0}
-            .about{grid-template-columns:1fr 1fr}
-            .about>div:last-child{grid-column:1/-1}
-            .cards{grid-template-columns:repeat(3,minmax(0,1fr))}
+        .menu-toggle {
+            display: none;
+            border: 0;
+            background: #07502b;
+            color: #fff;
+            border-radius: 10px;
+            padding: 10px 13px;
+            font-size: 20px;
+            cursor: pointer
         }
-        @media(max-width:720px){
-            .nav{position:sticky;display:grid;grid-template-columns:1fr auto auto;padding:10px 4%;gap:10px}
-            .brand{font-size:16px;line-height:1.05}
-            .brand img{width:40px;height:38px}
-            .brand small{font-size:8px}
-            .menu-toggle{display:block}
-            .links{display:none;grid-column:1/-1;flex-direction:column;align-items:stretch;gap:0;background:#fffdf7;border:1px solid #e6d9b9;border-radius:12px;padding:8px;box-shadow:0 8px 20px #0001}
-            .links.open{display:flex}
-            .links a{padding:12px 14px;border-bottom:1px solid #eee6d2}
-            .links a:last-child{border-bottom:0}
-            .nav>.order{font-size:11px;padding:10px 12px;white-space:nowrap}
-            .top{font-size:10px;justify-content:center;text-align:center;flex-wrap:wrap;padding:7px 4%}
-            .top span:last-child{display:none}
-            .hero img{width:100%;height:260px;object-fit:cover;object-position:center}
-            .hero .overlaybtn{left:50%;transform:translateX(-50%);bottom:7%;white-space:nowrap;padding:10px 17px;font-size:12px}
-            .trust{width:94%;grid-template-columns:1fr 1fr;padding:12px;gap:10px;margin-bottom:15px}
-            .trust article{justify-content:flex-start;gap:8px}
-            .trust b{font-size:10px}
-            .trust i{font-size:20px}
-            section{padding:34px 4%}
-            .about,.whygrid,.contact{grid-template-columns:1fr;gap:22px}
-            .about>div:last-child{grid-column:auto}
-            .farm{height:210px}
-            .heading{font-size:29px}
-            .copy{font-size:13px}
-            .cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-            .card img{height:125px}
-            .info{padding:10px}
-            .info h3{font-size:17px}
-            .info p{font-size:10px}
-            .info .order{font-size:10px;padding:9px 11px}
-            .quote{padding:24px}
-            .quote h3{font-size:25px}
-            .contactbox{padding:24px}
-            .news{flex-wrap:wrap;padding:20px 4%}
-            .news h3{font-size:20px}
-            .foot{grid-template-columns:1fr 1fr;gap:20px}
-            .bottom{display:flex;flex-direction:column;gap:6px;text-align:center;font-size:10px}
+
+        @media(max-width:1000px) {
+            .nav {
+                gap: 12px;
+                flex-wrap: wrap
+            }
+
+            .links {
+                gap: 12px;
+                font-size: 11px
+            }
+
+            .brand {
+                font-size: 18px
+            }
+
+            .brand img {
+                width: 45px;
+                height: 42px
+            }
+
+            .nav>.order {
+                padding: 11px 14px;
+                font-size: 12px
+            }
+
+            .trust {
+                grid-template-columns: repeat(3, 1fr)
+            }
+
+            .trust article {
+                border: 0
+            }
+
+            .about {
+                grid-template-columns: 1fr 1fr
+            }
+
+            .about>div:last-child {
+                grid-column: 1/-1
+            }
+
+            .cards {
+                grid-template-columns: repeat(3, minmax(0, 1fr))
+            }
         }
-        @media(max-width:380px){
-            .brand{font-size:14px}
-            .brand img{width:34px;height:34px}
-            .nav>.order{padding:9px 10px;font-size:10px}
-            .hero img{height:220px}
-            .cards{gap:8px}
-            .card img{height:105px}
-            .info .order{padding:8px 9px}
-            .trust{padding:9px}
+
+        @media(max-width:720px) {
+            .nav {
+                position: sticky;
+                display: grid;
+                grid-template-columns: 1fr auto auto;
+                padding: 10px 4%;
+                gap: 10px
+            }
+
+            .brand {
+                font-size: 16px;
+                line-height: 1.05
+            }
+
+            .brand img {
+                width: 40px;
+                height: 38px
+            }
+
+            .brand small {
+                font-size: 8px
+            }
+
+            .menu-toggle {
+                display: block
+            }
+
+            .links {
+                display: none;
+                grid-column: 1/-1;
+                flex-direction: column;
+                align-items: stretch;
+                gap: 0;
+                background: #fffdf7;
+                border: 1px solid #e6d9b9;
+                border-radius: 12px;
+                padding: 8px;
+                box-shadow: 0 8px 20px #0001
+            }
+
+            .links.open {
+                display: flex
+            }
+
+            .links a {
+                padding: 12px 14px;
+                border-bottom: 1px solid #eee6d2
+            }
+
+            .links a:last-child {
+                border-bottom: 0
+            }
+
+            .nav>.order {
+                font-size: 11px;
+                padding: 10px 12px;
+                white-space: nowrap
+            }
+
+            .top {
+                font-size: 10px;
+                justify-content: center;
+                text-align: center;
+                flex-wrap: wrap;
+                padding: 7px 4%
+            }
+
+            .top span:last-child {
+                display: none
+            }
+
+            .hero img {
+                width: 100%;
+                height: 260px;
+                object-fit: cover;
+                object-position: center
+            }
+
+            .hero .overlaybtn {
+                left: 50%;
+                transform: translateX(-50%);
+                bottom: 7%;
+                white-space: nowrap;
+                padding: 10px 17px;
+                font-size: 12px
+            }
+
+            .trust {
+                width: 94%;
+                grid-template-columns: 1fr 1fr;
+                padding: 12px;
+                gap: 10px;
+                margin-bottom: 15px
+            }
+
+            .trust article {
+                justify-content: flex-start;
+                gap: 8px
+            }
+
+            .trust b {
+                font-size: 10px
+            }
+
+            .trust i {
+                font-size: 20px
+            }
+
+            section {
+                padding: 34px 4%
+            }
+
+            .about,
+            .whygrid,
+            .contact {
+                grid-template-columns: 1fr;
+                gap: 22px
+            }
+
+            .about>div:last-child {
+                grid-column: auto
+            }
+
+            .farm {
+                height: 210px
+            }
+
+            .heading {
+                font-size: 29px
+            }
+
+            .copy {
+                font-size: 13px
+            }
+
+            .cards {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 10px
+            }
+
+            .card img {
+                height: 125px
+            }
+
+            .info {
+                padding: 10px
+            }
+
+            .info h3 {
+                font-size: 17px
+            }
+
+            .info p {
+                font-size: 10px
+            }
+
+            .info .order {
+                font-size: 10px;
+                padding: 9px 11px
+            }
+
+            .quote {
+                padding: 24px
+            }
+
+            .quote h3 {
+                font-size: 25px
+            }
+
+            .contactbox {
+                padding: 24px
+            }
+
+            .news {
+                flex-wrap: wrap;
+                padding: 20px 4%
+            }
+
+            .news h3 {
+                font-size: 20px
+            }
+
+            .foot {
+                grid-template-columns: 1fr 1fr;
+                gap: 20px
+            }
+
+            .bottom {
+                display: flex;
+                flex-direction: column;
+                gap: 6px;
+                text-align: center;
+                font-size: 10px
+            }
+        }
+
+        @media(max-width:380px) {
+            .brand {
+                font-size: 14px
+            }
+
+            .brand img {
+                width: 34px;
+                height: 34px
+            }
+
+            .nav>.order {
+                padding: 9px 10px;
+                font-size: 10px
+            }
+
+            .hero img {
+                height: 220px
+            }
+
+            .cards {
+                gap: 8px
+            }
+
+            .card img {
+                height: 105px
+            }
+
+            .info .order {
+                padding: 8px 9px
+            }
+
+            .trust {
+                padding: 9px
+            }
         }
 
         @media(prefers-reduced-motion:reduce) {
@@ -670,25 +905,137 @@
                 transform: none
             }
         }
-    
-        /* Membership, service areas, packaging and rewards */
-        .membership-section { background: linear-gradient(135deg,#f8f3e5,#fffdf7); }
-        .plan-grid,.service-grid,.pack-grid { display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px; }
-        .plan,.service-card,.pack-card,.offer-card { background:#fffdf7;border:1px solid #e4d6b2;border-radius:18px;padding:25px;box-shadow:0 10px 28px #153a2012;transition:.3s; }
-        .plan:hover,.service-card:hover,.pack-card:hover,.offer-card:hover { transform:translateY(-6px);box-shadow:0 16px 32px #153a2020; }
-        .plan.featured { border:2px solid #c5a03d;position:relative; }
-        .plan h3,.service-card h3,.pack-card h3,.offer-card h3 { font:700 22px 'Playfair Display';color:#07502b;margin:8px 0 12px; }
-        .plan ul,.service-card ul,.pack-card ul { padding-left:20px;color:#556451;font-size:13px;line-height:1.9; }
-        .plan .plan-tag { display:inline-block;background:#e9dfbd;color:#614b12;padding:6px 12px;border-radius:20px;font-size:11px;font-weight:700;letter-spacing:.08em; }
-        .plan .starting { font-size:14px;font-weight:700;color:#07502b;margin:14px 0; }
-        .service-card .city-icon { font-size:34px; }
-        .offer-band { background:#064526;color:#fff;padding:30px 4%;border-radius:20px;display:flex;align-items:center;justify-content:space-between;gap:20px; }
-        .offer-band h3 { font:700 27px 'Playfair Display';margin:0 0 8px;color:#f0d27a; }
-        .offer-band p { color:#e0eadf;font-size:13px;line-height:1.7;margin:0; }
-        .small-note { color:#6c765f;font-size:11px;line-height:1.7;margin-top:18px; }
-        .pack-card .pack-icon { font-size:38px; }
-        @media(max-width:720px){.plan-grid,.service-grid,.pack-grid{grid-template-columns:1fr}.offer-band{display:block}.offer-band .order{display:inline-block;margin-top:18px}}
 
+        /* Membership, service areas, packaging and rewards */
+        .membership-section {
+            background: linear-gradient(135deg, #f8f3e5, #fffdf7);
+        }
+
+        .plan-grid,
+        .service-grid,
+        .pack-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 20px;
+        }
+
+        .plan,
+        .service-card,
+        .pack-card,
+        .offer-card {
+            background: #fffdf7;
+            border: 1px solid #e4d6b2;
+            border-radius: 18px;
+            padding: 25px;
+            box-shadow: 0 10px 28px #153a2012;
+            transition: .3s;
+        }
+
+        .plan:hover,
+        .service-card:hover,
+        .pack-card:hover,
+        .offer-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 16px 32px #153a2020;
+        }
+
+        .plan.featured {
+            border: 2px solid #c5a03d;
+            position: relative;
+        }
+
+        .plan h3,
+        .service-card h3,
+        .pack-card h3,
+        .offer-card h3 {
+            font: 700 22px 'Playfair Display';
+            color: #07502b;
+            margin: 8px 0 12px;
+        }
+
+        .plan ul,
+        .service-card ul,
+        .pack-card ul {
+            padding-left: 20px;
+            color: #556451;
+            font-size: 13px;
+            line-height: 1.9;
+        }
+
+        .plan .plan-tag {
+            display: inline-block;
+            background: #e9dfbd;
+            color: #614b12;
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: .08em;
+        }
+
+        .plan .starting {
+            font-size: 14px;
+            font-weight: 700;
+            color: #07502b;
+            margin: 14px 0;
+        }
+
+        .service-card .city-icon {
+            font-size: 34px;
+        }
+
+        .offer-band {
+            background: #064526;
+            color: #fff;
+            padding: 30px 4%;
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+        }
+
+        .offer-band h3 {
+            font: 700 27px 'Playfair Display';
+            margin: 0 0 8px;
+            color: #f0d27a;
+        }
+
+        .offer-band p {
+            color: #e0eadf;
+            font-size: 13px;
+            line-height: 1.7;
+            margin: 0;
+        }
+
+        .small-note {
+            color: #6c765f;
+            font-size: 11px;
+            line-height: 1.7;
+            margin-top: 18px;
+        }
+
+        .pack-card .pack-icon {
+            font-size: 38px;
+        }
+
+        @media(max-width:720px) {
+
+            .plan-grid,
+            .service-grid,
+            .pack-grid {
+                grid-template-columns: 1fr
+            }
+
+            .offer-band {
+                display: block
+            }
+
+            .offer-band .order {
+                display: inline-block;
+                margin-top: 18px
+            }
+        }
     </style>
 
     <script type="application/ld+json">
@@ -724,11 +1071,13 @@
 <body>
     <div class="top"><span>☎ +91 80940 32687 &nbsp; | &nbsp; <b>WhatsApp Enquiries</b> &nbsp; | &nbsp; ⌖ Sardarshahar,
             Rajasthan</span><span><b>॥ Radhe Radhe ॥</b></span></div>
-    <header class="nav"><a class="brand" href="#"><img src="assets/Shree Shyam Dairy Farm Crest.png" alt="Shree Shyam Dairy Farm Logo"><span>Shree
+    <header class="nav"><a class="brand" href="#"><img src="assets/Shree Shyam Dairy Farm Crest.png"
+                alt="Shree Shyam Dairy Farm Logo"><span>Shree
                 Shyam<br>Dairy Farm<small>PURE • FRESH • EVERYDAY</small></span></a>
         <nav class="links"><a href="#">Home</a><a href="#about">About Us⌄</a><a href="#products">Our Products⌄</a><a
                 href="#farm">Our Farm</a><a href="#why">Why Us</a><a href="#reviews">Testimonials</a><a
-                href="#contact">Contact Us</a></nav><button class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" onclick="toggleMenu()">☰</button><a class="order"
+                href="#contact">Contact Us</a></nav><button class="menu-toggle" aria-label="Open navigation menu"
+            aria-expanded="false" onclick="toggleMenu()">☰</button><a class="order"
             href="https://wa.me/918094032687?text=Hello%20Shree%20Shyam%20Dairy%20Farm%2C%20I%20want%20to%20enquire.">🛒
             Order Now</a>
     </header>
@@ -742,43 +1091,43 @@
         <article><i>♥</i><b>Personal<br>Attention</b></article>
         <article><i>☏</i><b>WhatsApp<br>Enquiries</b></article>
     </div>
- 
-<section id="about">
-    <div class="about">
-        <div class="reveal">
-            <img class="farm" src="assets/farm.webp" alt="Shree Shyam Dairy Farm in Sardarshahar Rajasthan">
-        </div>
 
-        <div class="reveal">
-            <div class="eyebrow">About Our Dairy</div>
-            <h2 class="heading">Shree Shyam Dairy Farm – Sardarshahar</h2>
-            <p class="copy">
-                Welcome to Shree Shyam Dairy Farm, located in Sardarshahar,
-                Rajasthan. Our family has around 10 years of experience in
-                dairy work. We help customers find everyday dairy products
-                including milk, curd, paneer and desi ghee.
-                We believe in personal attention, quality dairy products
-                and building lasting relationships with our customers.
-                Contact us to enquire about product availability, prices
-                and delivery details in Sardarshahar.
-            </p>
-            <a class="order" style="display:inline-block;margin-top:15px" href="#contact">
-                Contact Our Dairy →
-            </a>
-        </div>
+    <section id="about">
+        <div class="about">
+            <div class="reveal">
+                <img class="farm" src="assets/farm.webp" alt="Shree Shyam Dairy Farm in Sardarshahar Rajasthan">
+            </div>
 
-        <div class="reveal">
-            <div class="eyebrow">Why Choose Us</div>
-            <h2 class="heading">Dairy Experience You Can Trust</h2>
-            <div class="ticks">
-                <span>10 Years of Family Dairy Experience</span>
-                <span>Milk, Curd, Paneer & Desi Ghee</span>
-                <span>Personal Customer Attention</span>
-                <span>Serving Customers in Sardarshahar</span>
+            <div class="reveal">
+                <div class="eyebrow">About Our Dairy</div>
+                <h2 class="heading">Shree Shyam Dairy Farm – Sardarshahar</h2>
+                <p class="copy">
+                    Welcome to Shree Shyam Dairy Farm, located in Sardarshahar,
+                    Rajasthan. Our family has around 10 years of experience in
+                    dairy work. We help customers find everyday dairy products
+                    including milk, curd, paneer and desi ghee.
+                    We believe in personal attention, quality dairy products
+                    and building lasting relationships with our customers.
+                    Contact us to enquire about product availability, prices
+                    and delivery details in Sardarshahar.
+                </p>
+                <a class="order" style="display:inline-block;margin-top:15px" href="#contact">
+                    Contact Our Dairy →
+                </a>
+            </div>
+
+            <div class="reveal">
+                <div class="eyebrow">Why Choose Us</div>
+                <h2 class="heading">Dairy Experience You Can Trust</h2>
+                <div class="ticks">
+                    <span>10 Years of Family Dairy Experience</span>
+                    <span>Milk, Curd, Paneer & Desi Ghee</span>
+                    <span>Personal Customer Attention</span>
+                    <span>Serving Customers in Sardarshahar</span>
+                </div>
             </div>
         </div>
-    </div>
-</section>
+    </section>
 
     <section class="products" id="products">
         <div class="head reveal">
@@ -795,7 +1144,8 @@
                         Enquire →</a>
                 </div>
             </div>
-            <div class="card reveal"><img src="assets/Homemade Paneer Makhanwala Recipe For A Nutritious Lunch Meal.jpg" alt="Paneer">
+            <div class="card reveal"><img src="assets/Homemade Paneer Makhanwala Recipe For A Nutritious Lunch Meal.jpg"
+                    alt="Paneer">
                 <div class="info">
                     <h3>Paneer</h3>
                     <p>For home-style dishes</p><a class="order"
@@ -818,80 +1168,190 @@
         <div class="head reveal">
             <div class="eyebrow">✦ Regular Customer Club ✦</div>
             <h2 class="heading">Your Daily Dairy, Made Simple</h2>
-            <p class="copy">Choose a daily milk plan from 2, 3, 5, 10, 15 or 20 litres, or a monthly ghee package. Contact us to confirm price, delivery schedule and membership benefits.</p>
+            <p class="copy">Choose a daily milk plan from 2, 3, 5, 10, 15 or 20 litres, or a monthly ghee package.
+                Contact us to confirm price, delivery schedule and membership benefits.</p>
         </div>
         <div class="plan-grid">
             <article class="plan reveal">
                 <span class="plan-tag">MILK MEMBERSHIP</span>
                 <h3>Silver Daily</h3>
                 <p class="starting">Starting from 2 litres of milk per day</p>
-                <ul><li>Regular delivery schedule</li><li>Monthly subscription enquiry</li><li>Member-only offers when available</li><li>Milk type and availability confirmed with our team</li></ul>
-                <a class="order" href="https://wa.me/918094032687?text=Hello%2C%20I%20want%20to%20enquire%20about%20the%202%20litre%20daily%20milk%20membership.">Enquire on WhatsApp →</a>
+                <ul>
+                    <li>Regular delivery schedule</li>
+                    <li>Monthly subscription enquiry</li>
+                    <li>Member-only offers when available</li>
+                    <li>Milk type and availability confirmed with our team</li>
+                </ul>
+                <a class="order"
+                    href="https://wa.me/918094032687?text=Hello%2C%20I%20want%20to%20enquire%20about%20the%202%20litre%20daily%20milk%20membership.">Enquire
+                    on WhatsApp →</a>
             </article>
             <article class="plan featured reveal">
                 <span class="plan-tag">POPULAR CHOICE</span>
                 <h3>Gold Daily</h3>
                 <p class="starting">3 litres of milk per day</p>
-                <ul><li>For families with regular dairy needs</li><li>Monthly membership option</li><li>Special coupon offers, if available</li><li>Delivery plan confirmed before signup</li></ul>
-                <a class="order" href="https://wa.me/918094032687?text=Hello%2C%20I%20want%20to%20enquire%20about%20the%203%20litre%20daily%20milk%20membership.">Enquire on WhatsApp →</a>
+                <ul>
+                    <li>For families with regular dairy needs</li>
+                    <li>Monthly membership option</li>
+                    <li>Special coupon offers, if available</li>
+                    <li>Delivery plan confirmed before signup</li>
+                </ul>
+                <a class="order"
+                    href="https://wa.me/918094032687?text=Hello%2C%20I%20want%20to%20enquire%20about%20the%203%20litre%20daily%20milk%20membership.">Enquire
+                    on WhatsApp →</a>
             </article>
             <article class="plan reveal">
                 <span class="plan-tag">FAMILY MEMBERSHIP</span>
                 <h3>Platinum Daily</h3>
                 <p class="starting">5 litres of milk per day</p>
-                <ul><li>Higher-quantity regular milk plan</li><li>Monthly subscription enquiry</li><li>Personal order coordination</li><li>Ask about custom quantities</li></ul>
-                <a class="order" href="https://wa.me/918094032687?text=Hello%2C%20I%20want%20to%20enquire%20about%20the%205%20litre%20daily%20milk%20membership.">Enquire on WhatsApp →</a>
+                <ul>
+                    <li>Higher-quantity regular milk plan</li>
+                    <li>Monthly subscription enquiry</li>
+                    <li>Personal order coordination</li>
+                    <li>Ask about custom quantities</li>
+                </ul>
+                <a class="order"
+                    href="https://wa.me/918094032687?text=Hello%2C%20I%20want%20to%20enquire%20about%20the%205%20litre%20daily%20milk%20membership.">Enquire
+                    on WhatsApp →</a>
             </article>
             <article class="plan reveal">
                 <span class="plan-tag">LARGE FAMILY PLAN</span>
                 <h3>10 Litre Daily</h3>
                 <p class="starting">10 litres of milk per day</p>
-                <ul><li>Higher-volume daily milk enquiry</li><li>Monthly membership option</li><li>Delivery and availability confirmed with our team</li><li>Ask about family or business requirements</li></ul>
-                <a class="order" href="https://wa.me/918094032687?text=Hello%2C%20I%20want%20to%20enquire%20about%20the%2010%20litre%20daily%20milk%20membership.">Enquire on WhatsApp →</a>
+                <ul>
+                    <li>Higher-volume daily milk enquiry</li>
+                    <li>Monthly membership option</li>
+                    <li>Delivery and availability confirmed with our team</li>
+                    <li>Ask about family or business requirements</li>
+                </ul>
+                <a class="order"
+                    href="https://wa.me/918094032687?text=Hello%2C%20I%20want%20to%20enquire%20about%20the%2010%20litre%20daily%20milk%20membership.">Enquire
+                    on WhatsApp →</a>
             </article>
             <article class="plan reveal">
                 <span class="plan-tag">BULK MILK PLAN</span>
                 <h3>15 Litre Daily</h3>
                 <p class="starting">15 litres of milk per day</p>
-                <ul><li>Bulk daily milk requirement</li><li>Monthly membership enquiry</li><li>Supply schedule confirmed before signup</li><li>Ask about availability in your area</li></ul>
-                <a class="order" href="https://wa.me/918094032687?text=Hello%2C%20I%20want%20to%20enquire%20about%20the%2015%20litre%20daily%20milk%20membership.">Enquire on WhatsApp →</a>
+                <ul>
+                    <li>Bulk daily milk requirement</li>
+                    <li>Monthly membership enquiry</li>
+                    <li>Supply schedule confirmed before signup</li>
+                    <li>Ask about availability in your area</li>
+                </ul>
+                <a class="order"
+                    href="https://wa.me/918094032687?text=Hello%2C%20I%20want%20to%20enquire%20about%20the%2015%20litre%20daily%20milk%20membership.">Enquire
+                    on WhatsApp →</a>
             </article>
             <article class="plan reveal">
                 <span class="plan-tag">BUSINESS / BULK PLAN</span>
                 <h3>20 Litre Daily</h3>
                 <p class="starting">20 litres of milk per day</p>
-                <ul><li>Large daily milk requirement</li><li>Monthly membership enquiry</li><li>Delivery timing and supply confirmed with our team</li><li>Contact us for custom quantities too</li></ul>
-                <a class="order" href="https://wa.me/918094032687?text=Hello%2C%20I%20want%20to%20enquire%20about%20the%2020%20litre%20daily%20milk%20membership.">Enquire on WhatsApp →</a>
+                <ul>
+                    <li>Large daily milk requirement</li>
+                    <li>Monthly membership enquiry</li>
+                    <li>Delivery timing and supply confirmed with our team</li>
+                    <li>Contact us for custom quantities too</li>
+                </ul>
+                <a class="order"
+                    href="https://wa.me/918094032687?text=Hello%2C%20I%20want%20to%20enquire%20about%20the%2020%20litre%20daily%20milk%20membership.">Enquire
+                    on WhatsApp →</a>
             </article>
 
         </div>
         <div class="head reveal" style="margin-top:42px">
             <div class="eyebrow">Pure Desi Ghee Membership</div>
             <h2 class="heading">Ghee Packages for Your Kitchen</h2>
-            <p class="copy">Ghee membership and recurring delivery start from 1 kg. Confirm your preferred schedule and price with us.</p>
+            <p class="copy">Ghee membership and recurring delivery start from 1 kg. Confirm your preferred schedule and
+                price with us.</p>
         </div>
         <div class="pack-grid">
-            <article class="pack-card reveal"><div class="pack-icon">🧈</div><h3>5 kg Ghee Membership</h3><p class="copy">Monthly ghee plan for regular customers.</p><a class="order" href="https://wa.me/918094032687?text=Hello%2C%20I%20want%20to%20enquire%20about%20the%205%20kg%20monthly%20ghee%20membership.">Enquire →</a></article>
-            <article class="pack-card reveal"><div class="pack-icon">🧈</div><h3>10 kg Ghee Membership</h3><p class="copy">A regular monthly package for home use.</p><a class="order" href="https://wa.me/918094032687?text=Hello%2C%20I%20want%20to%20enquire%20about%20the%2010%20kg%20monthly%20ghee%20membership.">Enquire →</a></article>
-            <article class="pack-card reveal"><div class="pack-icon">🧈</div><h3>15 kg Ghee Membership</h3><p class="copy">Monthly package for higher ghee requirements.</p><a class="order" href="https://wa.me/918094032687?text=Hello%2C%20I%20want%20to%20enquire%20about%20the%2015%20kg%20monthly%20ghee%20membership.">Enquire →</a></article>
-            <article class="pack-card reveal"><div class="pack-icon">🧈</div><h3>20 kg Ghee Membership</h3><p class="copy">Planned monthly supply for regular buyers.</p><a class="order" href="https://wa.me/918094032687?text=Hello%2C%20I%20want%20to%20enquire%20about%20the%2020%20kg%20monthly%20ghee%20membership.">Enquire →</a></article>
-            <article class="pack-card reveal"><div class="pack-icon">🧈</div><h3>30 kg Ghee Membership</h3><p class="copy">Bulk monthly package for large requirements.</p><a class="order" href="https://wa.me/918094032687?text=Hello%2C%20I%20want%20to%20enquire%20about%20the%2030%20kg%20monthly%20ghee%20membership.">Enquire →</a></article>
-            <article class="pack-card reveal"><div class="pack-icon">🧈</div><h3>40 kg Ghee Membership</h3><p class="copy">High-volume monthly membership package.</p><a class="order" href="https://wa.me/918094032687?text=Hello%2C%20I%20want%20to%20enquire%20about%20the%2040%20kg%20monthly%20ghee%20membership.">Enquire →</a></article>
-            <article class="pack-card reveal"><div class="pack-icon">🧈</div><h3>50 kg Ghee Membership</h3><p class="copy">Largest listed monthly ghee package.</p><a class="order" href="https://wa.me/918094032687?text=Hello%2C%20I%20want%20to%20enquire%20about%20the%2050%20kg%20monthly%20ghee%20membership.">Enquire →</a></article>
+            <article class="pack-card reveal">
+                <div class="pack-icon">🧈</div>
+                <h3>5 kg Ghee Membership</h3>
+                <p class="copy">Monthly ghee plan for regular customers.</p><a class="order"
+                    href="https://wa.me/918094032687?text=Hello%2C%20I%20want%20to%20enquire%20about%20the%205%20kg%20monthly%20ghee%20membership.">Enquire
+                    →</a>
+            </article>
+            <article class="pack-card reveal">
+                <div class="pack-icon">🧈</div>
+                <h3>10 kg Ghee Membership</h3>
+                <p class="copy">A regular monthly package for home use.</p><a class="order"
+                    href="https://wa.me/918094032687?text=Hello%2C%20I%20want%20to%20enquire%20about%20the%2010%20kg%20monthly%20ghee%20membership.">Enquire
+                    →</a>
+            </article>
+            <article class="pack-card reveal">
+                <div class="pack-icon">🧈</div>
+                <h3>15 kg Ghee Membership</h3>
+                <p class="copy">Monthly package for higher ghee requirements.</p><a class="order"
+                    href="https://wa.me/918094032687?text=Hello%2C%20I%20want%20to%20enquire%20about%20the%2015%20kg%20monthly%20ghee%20membership.">Enquire
+                    →</a>
+            </article>
+            <article class="pack-card reveal">
+                <div class="pack-icon">🧈</div>
+                <h3>20 kg Ghee Membership</h3>
+                <p class="copy">Planned monthly supply for regular buyers.</p><a class="order"
+                    href="https://wa.me/918094032687?text=Hello%2C%20I%20want%20to%20enquire%20about%20the%2020%20kg%20monthly%20ghee%20membership.">Enquire
+                    →</a>
+            </article>
+            <article class="pack-card reveal">
+                <div class="pack-icon">🧈</div>
+                <h3>30 kg Ghee Membership</h3>
+                <p class="copy">Bulk monthly package for large requirements.</p><a class="order"
+                    href="https://wa.me/918094032687?text=Hello%2C%20I%20want%20to%20enquire%20about%20the%2030%20kg%20monthly%20ghee%20membership.">Enquire
+                    →</a>
+            </article>
+            <article class="pack-card reveal">
+                <div class="pack-icon">🧈</div>
+                <h3>40 kg Ghee Membership</h3>
+                <p class="copy">High-volume monthly membership package.</p><a class="order"
+                    href="https://wa.me/918094032687?text=Hello%2C%20I%20want%20to%20enquire%20about%20the%2040%20kg%20monthly%20ghee%20membership.">Enquire
+                    →</a>
+            </article>
+            <article class="pack-card reveal">
+                <div class="pack-icon">🧈</div>
+                <h3>50 kg Ghee Membership</h3>
+                <p class="copy">Largest listed monthly ghee package.</p><a class="order"
+                    href="https://wa.me/918094032687?text=Hello%2C%20I%20want%20to%20enquire%20about%20the%2050%20kg%20monthly%20ghee%20membership.">Enquire
+                    →</a>
+            </article>
         </div>
-        <p class="small-note">Membership prices, payment terms, delivery frequency, pause/holiday options and availability will be confirmed directly before signup. This page is an enquiry feature; it does not yet take online payment or automatically schedule deliveries.</p>
+        <p class="small-note">Membership prices, payment terms, delivery frequency, pause/holiday options and
+            availability will be confirmed directly before signup. This page is an enquiry feature; it does not yet take
+            online payment or automatically schedule deliveries.</p>
     </section>
 
     <section id="services">
         <div class="head reveal">
             <div class="eyebrow">Delivery & Service Areas</div>
             <h2 class="heading">Serving Customers in Three Locations</h2>
-            <p class="copy">Contact us to confirm delivery coverage, product availability and schedule for your exact area or PIN code.</p>
+            <p class="copy">Contact us to confirm delivery coverage, product availability and schedule for your exact
+                area or PIN code.</p>
         </div>
         <div class="service-grid">
-            <article class="service-card reveal"><div class="city-icon">📍</div><h3>Sardarshahar</h3><p class="copy">Milk, desi ghee and dairy product enquiries. Ask about daily delivery and regular customer membership.</p><a class="order" href="https://wa.me/918094032687?text=Hello%2C%20please%20confirm%20delivery%20availability%20in%20Sardarshahar.">Check Availability →</a></article>
-            <article class="service-card reveal"><div class="city-icon">📍</div><h3>Chandigarh</h3><p class="copy">Enquire about milk subscriptions, desi ghee packages and home delivery options.</p><a class="order" href="https://wa.me/918094032687?text=Hello%2C%20please%20confirm%20delivery%20availability%20in%20Chandigarh.">Check Availability →</a></article>
-            <article class="service-card reveal"><div class="city-icon">📍</div><h3>Mohali</h3><p class="copy">Enquire about regular dairy orders, membership packages and delivery scheduling.</p><a class="order" href="https://wa.me/918094032687?text=Hello%2C%20please%20confirm%20delivery%20availability%20in%20Mohali.">Check Availability →</a></article>
+            <article class="service-card reveal">
+                <div class="city-icon">📍</div>
+                <h3>Sardarshahar</h3>
+                <p class="copy">Milk, desi ghee and dairy product enquiries. Ask about daily delivery and regular
+                    customer membership.</p><a class="order"
+                    href="https://wa.me/918094032687?text=Hello%2C%20please%20confirm%20delivery%20availability%20in%20Sardarshahar.">Check
+                    Availability →</a>
+            </article>
+            <article class="service-card reveal">
+                <div class="city-icon">📍</div>
+                <h3>Chandigarh</h3>
+                <p class="copy">Enquire about milk subscriptions, desi ghee packages and home delivery options.</p><a
+                    class="order"
+                    href="https://wa.me/918094032687?text=Hello%2C%20please%20confirm%20delivery%20availability%20in%20Chandigarh.">Check
+                    Availability →</a>
+            </article>
+            <article class="service-card reveal">
+                <div class="city-icon">📍</div>
+                <h3>Mohali</h3>
+                <p class="copy">Enquire about regular dairy orders, membership packages and delivery scheduling.</p><a
+                    class="order"
+                    href="https://wa.me/918094032687?text=Hello%2C%20please%20confirm%20delivery%20availability%20in%20Mohali.">Check
+                    Availability →</a>
+            </article>
         </div>
     </section>
 
@@ -899,20 +1359,42 @@
         <div class="head reveal">
             <div class="eyebrow">Packaging & Product Care</div>
             <h2 class="heading">Carefully Packed for Everyday Use</h2>
-            <p class="copy">Ask our team about the current pack size, packaging type, storage instructions and delivery handling for each product.</p>
+            <p class="copy">Ask our team about the current pack size, packaging type, storage instructions and delivery
+                handling for each product.</p>
         </div>
         <div class="pack-grid">
-            <article class="pack-card reveal"><div class="pack-icon">🥛</div><h3>Milk Packaging</h3><p class="copy">Daily quantity and available packaging options confirmed when you place your enquiry.</p></article>
-            <article class="pack-card reveal"><div class="pack-icon">🧈</div><h3>Ghee Packaging</h3><p class="copy">Ghee packages start from 1 kg. Ask about container type, seal and available pack sizes.</p></article>
-            <article class="pack-card reveal"><div class="pack-icon">📦</div><h3>Order & Delivery</h3><p class="copy">Packaging, delivery timing and handling details are confirmed with your order.</p></article>
+            <article class="pack-card reveal">
+                <div class="pack-icon">🥛</div>
+                <h3>Milk Packaging</h3>
+                <p class="copy">Daily quantity and available packaging options confirmed when you place your enquiry.
+                </p>
+            </article>
+            <article class="pack-card reveal">
+                <div class="pack-icon">🧈</div>
+                <h3>Ghee Packaging</h3>
+                <p class="copy">Ghee packages start from 1 kg. Ask about container type, seal and available pack sizes.
+                </p>
+            </article>
+            <article class="pack-card reveal">
+                <div class="pack-icon">📦</div>
+                <h3>Order & Delivery</h3>
+                <p class="copy">Packaging, delivery timing and handling details are confirmed with your order.</p>
+            </article>
         </div>
-        <p class="small-note">Packaging material and exact specifications may vary by product and order. Please confirm details with us before purchase.</p>
+        <p class="small-note">Packaging material and exact specifications may vary by product and order. Please confirm
+            details with us before purchase.</p>
     </section>
 
     <section id="offers">
         <div class="offer-band reveal">
-            <div><h3>Member Coupons & Customer Rewards</h3><p>Regular customers can enquire about available special offers, coupons and seasonal rewards.<br>Offers, eligibility and validity are confirmed by our team before use.</p></div>
-            <a class="order" href="https://wa.me/918094032687?text=Hello%2C%20please%20share%20current%20membership%20coupons%20and%20customer%20rewards.">View Current Offers →</a>
+            <div>
+                <h3>Member Coupons & Customer Rewards</h3>
+                <p>Regular customers can enquire about available special offers, coupons and seasonal
+                    rewards.<br>Offers, eligibility and validity are confirmed by our team before use.</p>
+            </div>
+            <a class="order"
+                href="https://wa.me/918094032687?text=Hello%2C%20please%20share%20current%20membership%20coupons%20and%20customer%20rewards.">View
+                Current Offers →</a>
         </div>
     </section>
 
@@ -961,16 +1443,21 @@
             <p>Shree Shyam Dairy Farm · Rajasthan</p>
         </div>
     </div>
-    
+
     <section id="local-dairy-info" class="section" aria-labelledby="local-dairy-heading">
-      <div class="container">
-        <h2 id="local-dairy-heading">Shree Shyam Dairy Farm – Milk, Desi Ghee & Dairy Products</h2>
-        <p>Shree Shyam Dairy Farm is a family dairy business in Sardarshahar, Rajasthan, with around 10 years of dairy experience. Customers can enquire about milk, curd, paneer and desi ghee, along with regular milk and monthly ghee membership plans.</p>
-        <p>For current product availability, prices, membership details and delivery-area confirmation, contact our team directly on WhatsApp. We aim to provide clear product information and help customers choose a suitable dairy plan.</p>
-        <p><strong>Local dairy enquiries:</strong> Sardarshahar, Churu, Rajasthan. Chandigarh and Mohali customers can contact us to confirm availability before placing an order.</p>
-      </div>
+        <div class="container">
+            <h2 id="local-dairy-heading">Shree Shyam Dairy Farm – Milk, Desi Ghee & Dairy Products</h2>
+            <p>Shree Shyam Dairy Farm is a family dairy business in Sardarshahar, Rajasthan, with around 10 years of
+                dairy experience. Customers can enquire about milk, curd, paneer and desi ghee, along with regular milk
+                and monthly ghee membership plans.</p>
+            <p>For current product availability, prices, membership details and delivery-area confirmation, contact our
+                team directly on WhatsApp. We aim to provide clear product information and help customers choose a
+                suitable dairy plan.</p>
+            <p><strong>Local dairy enquiries:</strong> Sardarshahar, Churu, Rajasthan. Chandigarh and Mohali customers
+                can contact us to confirm availability before placing an order.</p>
+        </div>
     </section>
-<footer>
+    <footer>
         <div class="foot">
             <div><a class="brand" style="color:white" href="#">🐄 Shree Shyam Dairy Farm</a>
                 <p>Milk, ghee, paneer, curd and dairy essentials. Contact us to confirm availability and details.</p>
@@ -991,7 +1478,7 @@
         <div class="bottom"><span>© 2026 Shree Shyam Dairy Farm. All rights
                 reserved.</span><span>shreeshyamdairy.in</span></div>
     </footer>
-    <script>function toggleMenu(){const menu=document.querySelector(".links");const btn=document.querySelector(".menu-toggle");menu.classList.toggle("open");btn.setAttribute("aria-expanded",menu.classList.contains("open"));btn.textContent=menu.classList.contains("open")?"✕":"☰"}document.querySelectorAll(".links a").forEach(a=>a.addEventListener("click",()=>{document.querySelector(".links").classList.remove("open");document.querySelector(".menu-toggle").setAttribute("aria-expanded","false");document.querySelector(".menu-toggle").textContent="☰"}));const io = new IntersectionObserver(es => es.forEach(e => {if (e.isIntersecting) {e.target.classList.add('show'); io.unobserve(e.target)} }), {threshold: .12}); document.querySelectorAll('.reveal').forEach(x => io.observe(x));</script>
+    <script>function toggleMenu() {const menu = document.querySelector(".links"); const btn = document.querySelector(".menu-toggle"); menu.classList.toggle("open"); btn.setAttribute("aria-expanded", menu.classList.contains("open")); btn.textContent = menu.classList.contains("open") ? "✕" : "☰"} document.querySelectorAll(".links a").forEach(a => a.addEventListener("click", () => {document.querySelector(".links").classList.remove("open"); document.querySelector(".menu-toggle").setAttribute("aria-expanded", "false"); document.querySelector(".menu-toggle").textContent = "☰"})); const io = new IntersectionObserver(es => es.forEach(e => {if (e.isIntersecting) {e.target.classList.add('show'); io.unobserve(e.target)} }), {threshold: .12}); document.querySelectorAll('.reveal').forEach(x => io.observe(x));</script>
 </body>
 
 </html>
