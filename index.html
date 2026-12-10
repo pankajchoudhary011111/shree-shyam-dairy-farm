@@ -1,11 +1,18 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-IN">
 
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="robots" content="index,follow,max-image-preview:large">
+    <meta name="theme-color" content="#063d27">
+    <meta name="author" content="Shree Shyam Dairy Farm">
+    <meta property="og:locale" content="en_IN">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Shree Shyam Dairy Farm | Fresh Milk & Desi Ghee">
+    <meta name="twitter:description" content="Explore milk, curd, paneer and desi ghee membership plans from Shree Shyam Dairy Farm, Sardarshahar. WhatsApp to enquire.">
     <title>Shree Shyam Dairy Farm Sardarshahar | Fresh Milk, Desi Ghee & Paneer</title>
-<meta name="description" content="Shree Shyam Dairy Farm, Sardarshahar, Rajasthan. Enquire for fresh milk, curd, paneer and desi ghee. Contact us on WhatsApp for prices and delivery details.">
+<meta name="description" content="Shree Shyam Dairy Farm, Sardarshahar, Rajasthan. Explore milk, paneer and desi ghee, regular customer membership packages, offers and delivery enquiries for Sardarshahar, Chandigarh and Mohali. Contact us on WhatsApp to confirm availability.">
     <meta property="og:title" content="Shree Shyam Dairy Farm | Sardarshahar">
 <meta property="og:description" content="Explore milk, curd, paneer and desi ghee. Contact Shree Shyam Dairy Farm on WhatsApp for product details and orders.">
 <meta property="og:url" content="https://shreeshyamdairy.in/">
@@ -239,11 +246,7 @@
             margin-bottom: 30px
         }
 
-        .cards {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
+        .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
 
         .card {
             background: #fffdf7;
@@ -667,6 +670,25 @@
                 transform: none
             }
         }
+    
+        /* Membership, service areas, packaging and rewards */
+        .membership-section { background: linear-gradient(135deg,#f8f3e5,#fffdf7); }
+        .plan-grid,.service-grid,.pack-grid { display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px; }
+        .plan,.service-card,.pack-card,.offer-card { background:#fffdf7;border:1px solid #e4d6b2;border-radius:18px;padding:25px;box-shadow:0 10px 28px #153a2012;transition:.3s; }
+        .plan:hover,.service-card:hover,.pack-card:hover,.offer-card:hover { transform:translateY(-6px);box-shadow:0 16px 32px #153a2020; }
+        .plan.featured { border:2px solid #c5a03d;position:relative; }
+        .plan h3,.service-card h3,.pack-card h3,.offer-card h3 { font:700 22px 'Playfair Display';color:#07502b;margin:8px 0 12px; }
+        .plan ul,.service-card ul,.pack-card ul { padding-left:20px;color:#556451;font-size:13px;line-height:1.9; }
+        .plan .plan-tag { display:inline-block;background:#e9dfbd;color:#614b12;padding:6px 12px;border-radius:20px;font-size:11px;font-weight:700;letter-spacing:.08em; }
+        .plan .starting { font-size:14px;font-weight:700;color:#07502b;margin:14px 0; }
+        .service-card .city-icon { font-size:34px; }
+        .offer-band { background:#064526;color:#fff;padding:30px 4%;border-radius:20px;display:flex;align-items:center;justify-content:space-between;gap:20px; }
+        .offer-band h3 { font:700 27px 'Playfair Display';margin:0 0 8px;color:#f0d27a; }
+        .offer-band p { color:#e0eadf;font-size:13px;line-height:1.7;margin:0; }
+        .small-note { color:#6c765f;font-size:11px;line-height:1.7;margin-top:18px; }
+        .pack-card .pack-icon { font-size:38px; }
+        @media(max-width:720px){.plan-grid,.service-grid,.pack-grid{grid-template-columns:1fr}.offer-band{display:block}.offer-band .order{display:inline-block;margin-top:18px}}
+
     </style>
 
     <script type="application/ld+json">
@@ -676,7 +698,18 @@
   "name": "Shree Shyam Dairy Farm",
   "url": "https://shreeshyamdairy.in/",
   "telephone": "+91-80940-32687",
-  "description": "Shree Shyam Dairy Farm in Sardarshahar, Rajasthan. Enquire about milk, curd, paneer and ghee.",
+  "description": "Shree Shyam Dairy Farm in Sardarshahar, Rajasthan. Enquire about fresh milk, curd, paneer, desi ghee and monthly membership packages.",
+  "priceRange": "Contact for prices",
+  "areaServed": { "@type": "City", "name": "Sardarshahar" },
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Dairy Products and Membership Enquiries",
+    "itemListElement": [
+      { "@type": "Offer", "itemOffered": { "@type": "Product", "name": "Fresh Milk Membership" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Product", "name": "Desi Ghee Membership" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Product", "name": "Paneer and Curd" } }
+    ]
+  },
   "address": {
     "@type": "PostalAddress",
     "addressLocality": "Sardarshahar",
@@ -780,6 +813,109 @@
             </div>
         </div>
     </section>
+
+    <section class="membership-section" id="membership">
+        <div class="head reveal">
+            <div class="eyebrow">✦ Regular Customer Club ✦</div>
+            <h2 class="heading">Your Daily Dairy, Made Simple</h2>
+            <p class="copy">Choose a daily milk plan from 2, 3, 5, 10, 15 or 20 litres, or a monthly ghee package. Contact us to confirm price, delivery schedule and membership benefits.</p>
+        </div>
+        <div class="plan-grid">
+            <article class="plan reveal">
+                <span class="plan-tag">MILK MEMBERSHIP</span>
+                <h3>Silver Daily</h3>
+                <p class="starting">Starting from 2 litres of milk per day</p>
+                <ul><li>Regular delivery schedule</li><li>Monthly subscription enquiry</li><li>Member-only offers when available</li><li>Milk type and availability confirmed with our team</li></ul>
+                <a class="order" href="https://wa.me/918094032687?text=Hello%2C%20I%20want%20to%20enquire%20about%20the%202%20litre%20daily%20milk%20membership.">Enquire on WhatsApp →</a>
+            </article>
+            <article class="plan featured reveal">
+                <span class="plan-tag">POPULAR CHOICE</span>
+                <h3>Gold Daily</h3>
+                <p class="starting">3 litres of milk per day</p>
+                <ul><li>For families with regular dairy needs</li><li>Monthly membership option</li><li>Special coupon offers, if available</li><li>Delivery plan confirmed before signup</li></ul>
+                <a class="order" href="https://wa.me/918094032687?text=Hello%2C%20I%20want%20to%20enquire%20about%20the%203%20litre%20daily%20milk%20membership.">Enquire on WhatsApp →</a>
+            </article>
+            <article class="plan reveal">
+                <span class="plan-tag">FAMILY MEMBERSHIP</span>
+                <h3>Platinum Daily</h3>
+                <p class="starting">5 litres of milk per day</p>
+                <ul><li>Higher-quantity regular milk plan</li><li>Monthly subscription enquiry</li><li>Personal order coordination</li><li>Ask about custom quantities</li></ul>
+                <a class="order" href="https://wa.me/918094032687?text=Hello%2C%20I%20want%20to%20enquire%20about%20the%205%20litre%20daily%20milk%20membership.">Enquire on WhatsApp →</a>
+            </article>
+            <article class="plan reveal">
+                <span class="plan-tag">LARGE FAMILY PLAN</span>
+                <h3>10 Litre Daily</h3>
+                <p class="starting">10 litres of milk per day</p>
+                <ul><li>Higher-volume daily milk enquiry</li><li>Monthly membership option</li><li>Delivery and availability confirmed with our team</li><li>Ask about family or business requirements</li></ul>
+                <a class="order" href="https://wa.me/918094032687?text=Hello%2C%20I%20want%20to%20enquire%20about%20the%2010%20litre%20daily%20milk%20membership.">Enquire on WhatsApp →</a>
+            </article>
+            <article class="plan reveal">
+                <span class="plan-tag">BULK MILK PLAN</span>
+                <h3>15 Litre Daily</h3>
+                <p class="starting">15 litres of milk per day</p>
+                <ul><li>Bulk daily milk requirement</li><li>Monthly membership enquiry</li><li>Supply schedule confirmed before signup</li><li>Ask about availability in your area</li></ul>
+                <a class="order" href="https://wa.me/918094032687?text=Hello%2C%20I%20want%20to%20enquire%20about%20the%2015%20litre%20daily%20milk%20membership.">Enquire on WhatsApp →</a>
+            </article>
+            <article class="plan reveal">
+                <span class="plan-tag">BUSINESS / BULK PLAN</span>
+                <h3>20 Litre Daily</h3>
+                <p class="starting">20 litres of milk per day</p>
+                <ul><li>Large daily milk requirement</li><li>Monthly membership enquiry</li><li>Delivery timing and supply confirmed with our team</li><li>Contact us for custom quantities too</li></ul>
+                <a class="order" href="https://wa.me/918094032687?text=Hello%2C%20I%20want%20to%20enquire%20about%20the%2020%20litre%20daily%20milk%20membership.">Enquire on WhatsApp →</a>
+            </article>
+
+        </div>
+        <div class="head reveal" style="margin-top:42px">
+            <div class="eyebrow">Pure Desi Ghee Membership</div>
+            <h2 class="heading">Ghee Packages for Your Kitchen</h2>
+            <p class="copy">Ghee membership and recurring delivery start from 1 kg. Confirm your preferred schedule and price with us.</p>
+        </div>
+        <div class="pack-grid">
+            <article class="pack-card reveal"><div class="pack-icon">🧈</div><h3>5 kg Ghee Membership</h3><p class="copy">Monthly ghee plan for regular customers.</p><a class="order" href="https://wa.me/918094032687?text=Hello%2C%20I%20want%20to%20enquire%20about%20the%205%20kg%20monthly%20ghee%20membership.">Enquire →</a></article>
+            <article class="pack-card reveal"><div class="pack-icon">🧈</div><h3>10 kg Ghee Membership</h3><p class="copy">A regular monthly package for home use.</p><a class="order" href="https://wa.me/918094032687?text=Hello%2C%20I%20want%20to%20enquire%20about%20the%2010%20kg%20monthly%20ghee%20membership.">Enquire →</a></article>
+            <article class="pack-card reveal"><div class="pack-icon">🧈</div><h3>15 kg Ghee Membership</h3><p class="copy">Monthly package for higher ghee requirements.</p><a class="order" href="https://wa.me/918094032687?text=Hello%2C%20I%20want%20to%20enquire%20about%20the%2015%20kg%20monthly%20ghee%20membership.">Enquire →</a></article>
+            <article class="pack-card reveal"><div class="pack-icon">🧈</div><h3>20 kg Ghee Membership</h3><p class="copy">Planned monthly supply for regular buyers.</p><a class="order" href="https://wa.me/918094032687?text=Hello%2C%20I%20want%20to%20enquire%20about%20the%2020%20kg%20monthly%20ghee%20membership.">Enquire →</a></article>
+            <article class="pack-card reveal"><div class="pack-icon">🧈</div><h3>30 kg Ghee Membership</h3><p class="copy">Bulk monthly package for large requirements.</p><a class="order" href="https://wa.me/918094032687?text=Hello%2C%20I%20want%20to%20enquire%20about%20the%2030%20kg%20monthly%20ghee%20membership.">Enquire →</a></article>
+            <article class="pack-card reveal"><div class="pack-icon">🧈</div><h3>40 kg Ghee Membership</h3><p class="copy">High-volume monthly membership package.</p><a class="order" href="https://wa.me/918094032687?text=Hello%2C%20I%20want%20to%20enquire%20about%20the%2040%20kg%20monthly%20ghee%20membership.">Enquire →</a></article>
+            <article class="pack-card reveal"><div class="pack-icon">🧈</div><h3>50 kg Ghee Membership</h3><p class="copy">Largest listed monthly ghee package.</p><a class="order" href="https://wa.me/918094032687?text=Hello%2C%20I%20want%20to%20enquire%20about%20the%2050%20kg%20monthly%20ghee%20membership.">Enquire →</a></article>
+        </div>
+        <p class="small-note">Membership prices, payment terms, delivery frequency, pause/holiday options and availability will be confirmed directly before signup. This page is an enquiry feature; it does not yet take online payment or automatically schedule deliveries.</p>
+    </section>
+
+    <section id="services">
+        <div class="head reveal">
+            <div class="eyebrow">Delivery & Service Areas</div>
+            <h2 class="heading">Serving Customers in Three Locations</h2>
+            <p class="copy">Contact us to confirm delivery coverage, product availability and schedule for your exact area or PIN code.</p>
+        </div>
+        <div class="service-grid">
+            <article class="service-card reveal"><div class="city-icon">📍</div><h3>Sardarshahar</h3><p class="copy">Milk, desi ghee and dairy product enquiries. Ask about daily delivery and regular customer membership.</p><a class="order" href="https://wa.me/918094032687?text=Hello%2C%20please%20confirm%20delivery%20availability%20in%20Sardarshahar.">Check Availability →</a></article>
+            <article class="service-card reveal"><div class="city-icon">📍</div><h3>Chandigarh</h3><p class="copy">Enquire about milk subscriptions, desi ghee packages and home delivery options.</p><a class="order" href="https://wa.me/918094032687?text=Hello%2C%20please%20confirm%20delivery%20availability%20in%20Chandigarh.">Check Availability →</a></article>
+            <article class="service-card reveal"><div class="city-icon">📍</div><h3>Mohali</h3><p class="copy">Enquire about regular dairy orders, membership packages and delivery scheduling.</p><a class="order" href="https://wa.me/918094032687?text=Hello%2C%20please%20confirm%20delivery%20availability%20in%20Mohali.">Check Availability →</a></article>
+        </div>
+    </section>
+
+    <section class="products" id="packaging">
+        <div class="head reveal">
+            <div class="eyebrow">Packaging & Product Care</div>
+            <h2 class="heading">Carefully Packed for Everyday Use</h2>
+            <p class="copy">Ask our team about the current pack size, packaging type, storage instructions and delivery handling for each product.</p>
+        </div>
+        <div class="pack-grid">
+            <article class="pack-card reveal"><div class="pack-icon">🥛</div><h3>Milk Packaging</h3><p class="copy">Daily quantity and available packaging options confirmed when you place your enquiry.</p></article>
+            <article class="pack-card reveal"><div class="pack-icon">🧈</div><h3>Ghee Packaging</h3><p class="copy">Ghee packages start from 1 kg. Ask about container type, seal and available pack sizes.</p></article>
+            <article class="pack-card reveal"><div class="pack-icon">📦</div><h3>Order & Delivery</h3><p class="copy">Packaging, delivery timing and handling details are confirmed with your order.</p></article>
+        </div>
+        <p class="small-note">Packaging material and exact specifications may vary by product and order. Please confirm details with us before purchase.</p>
+    </section>
+
+    <section id="offers">
+        <div class="offer-band reveal">
+            <div><h3>Member Coupons & Customer Rewards</h3><p>Regular customers can enquire about available special offers, coupons and seasonal rewards.<br>Offers, eligibility and validity are confirmed by our team before use.</p></div>
+            <a class="order" href="https://wa.me/918094032687?text=Hello%2C%20please%20share%20current%20membership%20coupons%20and%20customer%20rewards.">View Current Offers →</a>
+        </div>
+    </section>
+
     <section class="why" id="why">
         <div class="whygrid">
             <div class="reveal">
@@ -825,7 +961,16 @@
             <p>Shree Shyam Dairy Farm · Rajasthan</p>
         </div>
     </div>
-    <footer>
+    
+    <section id="local-dairy-info" class="section" aria-labelledby="local-dairy-heading">
+      <div class="container">
+        <h2 id="local-dairy-heading">Shree Shyam Dairy Farm – Milk, Desi Ghee & Dairy Products</h2>
+        <p>Shree Shyam Dairy Farm is a family dairy business in Sardarshahar, Rajasthan, with around 10 years of dairy experience. Customers can enquire about milk, curd, paneer and desi ghee, along with regular milk and monthly ghee membership plans.</p>
+        <p>For current product availability, prices, membership details and delivery-area confirmation, contact our team directly on WhatsApp. We aim to provide clear product information and help customers choose a suitable dairy plan.</p>
+        <p><strong>Local dairy enquiries:</strong> Sardarshahar, Churu, Rajasthan. Chandigarh and Mohali customers can contact us to confirm availability before placing an order.</p>
+      </div>
+    </section>
+<footer>
         <div class="foot">
             <div><a class="brand" style="color:white" href="#">🐄 Shree Shyam Dairy Farm</a>
                 <p>Milk, ghee, paneer, curd and dairy essentials. Contact us to confirm availability and details.</p>
