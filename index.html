@@ -2206,6 +2206,24 @@ body {
     }),{threshold:.5});document.querySelectorAll('.stat-number[data-count]').forEach(el=>statsObserver.observe(el));
     </script>
 
+
+
+    <script>
+document.querySelectorAll('img').forEach(img => {
+    if (!img.closest('.hero') && !img.closest('.brand')) {
+        img.loading = 'lazy';
+        img.decoding = 'async';
+    }
+});
+
+const heroImg = document.querySelector('.hero img');
+
+if (heroImg) {
+    heroImg.loading = 'eager';
+    heroImg.fetchPriority = 'high';
+}
+</script>
+
   </body>
 
 </html>
