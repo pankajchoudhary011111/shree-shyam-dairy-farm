@@ -2485,6 +2485,40 @@ window.addEventListener('scroll', function() {
     topBtn.style.display = window.scrollY > 300 ? 'block' : 'none';
 });
 </script>
+
+
+    
+<!-- Floating Cart Button -->
+<style>
+.floating-cart-btn {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  z-index: 99999;
+  background: #07502b;
+  color: white;
+  padding: 14px 20px;
+  border: 2px solid #e5bd4b;
+  border-radius: 50px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 5px 20px #0004;
+}
+.floating-cart-btn span {
+  background: #e5bd4b;
+  color: #07502b;
+  padding: 4px 9px;
+  border-radius: 50%;
+  margin-left: 6px;
+}
+</style>
+
+<button class="floating-cart-btn"
+onclick="document.getElementById('dairy-cart').scrollIntoView({behavior:'smooth'})">
+🛒 My Cart <span id="floating-cart-count">0</span>
+</button>
+
   </body>
 
 </html>
