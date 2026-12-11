@@ -1403,6 +1403,54 @@ body {
 }
 
 
+/* Product Cards - Final Responsive Fix */
+.cards {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+    max-width: 1250px;
+    margin: 0 auto;
+    justify-content: center;
+}
+
+.card.reveal.show {
+    width: auto !important;
+    float: none !important;
+    min-width: 0;
+}
+
+.card {
+    width: 100%;
+    min-width: 0;
+}
+
+.card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+}
+
+@media (max-width: 720px) {
+    .cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .card img {
+        height: 145px;
+    }
+}
+
+@media (max-width: 380px) {
+    .cards {
+        gap: 8px;
+    }
+
+    .card img {
+        height: 115px;
+    }
+}
+
     </style>
 
     <script type="application/ld+json">
