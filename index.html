@@ -1035,6 +1035,154 @@
                 margin-top: 18px
             }
         }
+
+
+        
+/* PREMIUM DAIRY TOUR */
+
+.dairy-tour-section {
+    padding: 80px 20px;
+    background: linear-gradient(
+        135deg,
+        #f0fff5,
+        #ffffff,
+        #e9f8ed
+    );
+    overflow: hidden;
+}
+
+.tour-container {
+    max-width: 1150px;
+    margin: auto;
+    text-align: center;
+}
+
+.tour-badge {
+    display: inline-block;
+    padding: 10px 22px;
+    background: #e0f5e6;
+    color: #16763c;
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.dairy-tour-section h2 {
+    font-size: clamp(30px, 5vw, 48px);
+    font-weight: 800;
+    color: #173c27;
+    margin: 22px 0;
+}
+
+.dairy-tour-section h2 span {
+    color: #25944e;
+}
+
+.tour-description {
+    max-width: 750px;
+    margin: 0 auto 35px;
+    color: #647568;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.tour-video-box {
+    position: relative;
+    max-width: 1000px;
+    margin: auto;
+    border-radius: 24px;
+    overflow: hidden;
+    background: #12251a;
+    box-shadow: 0 20px 60px rgba(0, 60, 25, 0.2);
+    border: 5px solid white;
+}
+
+.tour-video-box video {
+    width: 100%;
+    display: block;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+}
+
+.tour-video-label {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    padding: 12px 20px;
+    background: rgba(0, 0, 0, 0.65);
+    color: white;
+    border-radius: 50px;
+    font-size: 14px;
+    font-weight: 600;
+    backdrop-filter: blur(8px);
+}
+
+.live-dot {
+    display: inline-block;
+    width: 9px;
+    height: 9px;
+    background: #44ed82;
+    border-radius: 50%;
+    margin-right: 8px;
+    box-shadow: 0 0 10px #44ed82;
+}
+
+.tour-features {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-top: 35px;
+}
+
+.tour-feature {
+    padding: 28px 15px;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(0, 50, 20, 0.06);
+    transition: 0.3s;
+}
+
+.tour-feature:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0, 80, 30, 0.12);
+}
+
+.tour-feature span {
+    font-size: 38px;
+}
+
+.tour-feature h3 {
+    color: #205b34;
+    font-size: 19px;
+    margin: 15px 0 8px;
+}
+
+.tour-feature p {
+    color: #78867b;
+    font-size: 14px;
+}
+
+@media (max-width: 700px) {
+    .dairy-tour-section {
+        padding: 50px 15px;
+    }
+
+    .tour-features {
+        grid-template-columns: 1fr;
+    }
+
+    .tour-video-box {
+        border-radius: 15px;
+    }
+
+    .tour-video-label {
+        top: 10px;
+        left: 10px;
+        font-size: 11px;
+        padding: 8px 12px;
+    }
+}
+
     </style>
 
     <script type="application/ld+json">
@@ -1319,6 +1467,67 @@
             online payment or automatically schedule deliveries.</p>
     </section>
 
+    
+<section class="dairy-tour-section" id="dairy-tour">
+
+    <div class="tour-container">
+
+        <div class="tour-badge">
+            🐄 OUR DAIRY FARM
+        </div>
+
+        <h2>
+            Explore Our <span>Dairy Farm</span>
+        </h2>
+
+        <p class="tour-description">
+            Welcome to Shree Shyam Dairy Farm.
+            Take a virtual tour of our farm, meet our
+            buffaloes and cows, and experience our
+            journey of pure and fresh milk.
+        </p>
+
+        <div class="tour-video-box">
+
+            <video autoplay muted loop playsinline controls>
+                <source src="assets/shree_shyam_realistic_dairy_tour.mp4"
+                type="video/mp4">
+            </video>
+
+            <div class="tour-video-label">
+                <span class="live-dot"></span>
+                Virtual Dairy Tour
+            </div>
+
+        </div>
+
+        <div class="tour-features">
+
+            <div class="tour-feature">
+                <span>🐃</span>
+                <h3>Healthy Buffaloes</h3>
+                <p>Our dairy farm animals</p>
+            </div>
+
+            <div class="tour-feature">
+                <span>🥛</span>
+                <h3>Pure & Fresh Milk</h3>
+                <p>Freshness you can trust</p>
+            </div>
+
+            <div class="tour-feature">
+                <span>🌿</span>
+                <h3>Natural Dairy Farm</h3>
+                <p>See our farm environment</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+    
     <section id="services">
         <div class="head reveal">
             <div class="eyebrow">Delivery & Service Areas</div>
