@@ -1193,6 +1193,40 @@
     }
 }
 
+
+        /* CENTER PRODUCT CARDS */
+.cards {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 1350px;
+    margin: 0 auto !important;
+    justify-content: center;
+}
+
+/* DESKTOP CENTER */
+@media (min-width: 1100px) {
+    .cards {
+        grid-template-columns: repeat(3, 420px);
+        justify-content: center;
+    }
+}
+
+/* TABLET */
+@media (max-width: 900px) {
+    .cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* MOBILE */
+@media (max-width: 560px) {
+    .cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+}
+
     </style>
 
     <script type="application/ld+json">
@@ -1705,25 +1739,7 @@
         </div>
     </section>
 
-    <section class="why" id="why">
-        <div class="whygrid">
-            <div class="reveal">
-                <div class="eyebrow">Why Us</div>
-                <h2 class="heading">A family touch for your dairy needs.</h2>
-                <p class="copy">We value clear communication and helpful service. Message us to discuss products,
-                    current availability and delivery options for your area.</p>
-                <div class="ticks"><span>Around 10 years of family dairy experience</span><span>Availability and price
-                        confirmed directly</span><span>Easy WhatsApp enquiries</span></div>
-            </div>
-            <div class="quote reveal" id="reviews">
-                <div class="stars">✦ ✦ ✦ ✦ ✦</div>
-                <h3>“Everyday dairy products, with personal care.”</h3>
-                <p>We aim to make your enquiry simple and convenient. Contact us directly for current product and
-                    service details.</p>
-                <div class="eyebrow" style="margin-top:18px">— Shree Shyam Dairy Farm</div>
-            </div>
-        </div>
-    </section>
+    
     <section class="contact" id="contact">
         <div class="reveal">
             <div class="eyebrow">Contact Us</div>
