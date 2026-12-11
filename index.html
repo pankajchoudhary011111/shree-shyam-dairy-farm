@@ -1490,6 +1490,43 @@ img {
         font-size: clamp(22px, 6vw, 30px);
     }
 }
+
+
+        /* Professional Button Hover Effects */
+button, .btn, .overlaybtn, .order-btn {
+    transition: all 0.3s ease !important;
+    cursor: pointer;
+}
+
+button:hover, .btn:hover, .overlaybtn:hover, .order-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+}
+
+button:active, .btn:active, .overlaybtn:active, .order-btn:active {
+    transform: scale(0.97);
+}
+
+
+        #backToTop {
+    position: fixed;
+    bottom: 90px;
+    right: 20px;
+    width: 45px;
+    height: 45px;
+    border: none;
+    border-radius: 50%;
+    background: #176b35;
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+    z-index: 9999;
+    display: none;
+    box-shadow: 0 4px 12px rgba(0,0,0,.2);
+}
+#backToTop:hover {
+    background: #d99b22;
+}
 </style>
 
     </style>
@@ -2411,6 +2448,16 @@ if (heroImg) {
 }
 </script>
 
+
+    <button id="backToTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script>
+const topBtn = document.getElementById('backToTop');
+
+window.addEventListener('scroll', function() {
+    topBtn.style.display = window.scrollY > 300 ? 'block' : 'none';
+});
+</script>
   </body>
 
 </html>
