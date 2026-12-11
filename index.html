@@ -1420,7 +1420,11 @@
                 Current Offers →</a>
         </div>
     </section>
-
+<!-- PRODUCT CARD BUTTON EXAMPLE -->
+<button onclick="addToCart('Fresh Milk')">🛒 Add to Cart</button>
+<button onclick="addToCart('Desi Ghee')">🛒 Add to Cart</button>
+<button onclick="addToCart('Fresh Paneer')">🛒 Add to Cart</button>
+<button onclick="addToCart('Fresh Curd')">🛒 Add to Cart</button>
     <section class="why" id="why">
         <div class="whygrid">
             <div class="reveal">
@@ -1569,6 +1573,156 @@
       if(entry.isIntersecting){const el=entry.target;const target=Number(el.dataset.count||0);let n=0;const duration=1000;const start=performance.now();function tick(now){const progress=Math.min((now-start)/duration,1);n=Math.floor(target*progress);el.textContent=n+(target===10?'+':'');if(progress<1)requestAnimationFrame(tick)}requestAnimationFrame(tick);statsObserver.unobserve(el)}
     }),{threshold:.5});document.querySelectorAll('.stat-number[data-count]').forEach(el=>statsObserver.observe(el));
     </script>
+
+
+    <!-- FLOATING CART BUTTON -->
+<div id="floatingCart" onclick="document.getElementById('shoppingCart').scrollIntoView({behavior:'smooth'})">
+  🛒 Cart (<span id="cartCount">0</span>)
+</div>
+
+<style>
+#floatingCart{
+  position:fixed;
+  right:20px;
+  bottom:100px;
+  background:#087443;
+  color:white;
+  padding:15px 24px;
+  border-radius:50px;
+  font-size:18px;
+  font-weight:bold;
+  cursor:pointer;
+  z-index:9999;
+  box-shadow:0 5px 20px #0003;
+}
+#shoppingCart{
+  max-width:700px;
+  margin:40px auto;
+  padding:25px;
+  background:#fffaf0;
+  border:2px solid #087443;
+  border-radius:20px;
+}
+.cartItem{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:10px;
+  padding:12px 0;
+  border-bottom:1px solid #ddd;
+}
+.cartItem button{
+  background:#087443;
+  color:white;
+  border:0;
+  padding:8px 13px;
+  border-radius:8px;
+  cursor:pointer;
+}
+.cartOrderBtn{
+  width:100%;
+  padding:15px;
+  background:#087443;
+  color:white;
+  border:0;
+  border-radius:12px;
+  font-size:18px;
+  cursor:pointer;
+  margin-top:20px;
+}
+</style>
+
+<!-- CART SECTION -->
+<div id="shoppingCart">
+  <h2>🛒 Your Shopping Cart</h2>
+  <div id="cartItems">Your cart is empty.</div>
+  <h3>Total Items: <span id="totalItems">0</span></h3>
+  <button class="cartOrderBtn" onclick="sendCartWhatsApp()">
+    Order on WhatsApp →
+  </button>
+</div>
+
+<script>
+let dairyCart = [];
+
+function addToCart(name){
+  let item = dairyCart.find(p => p.name === name);
+
+  if(item){
+    item.qty++;
+  }else{
+    dairyCart.push({name:name,qty:1});
+  }
+
+  updateCart();
+}
+
+function changeQty(name,change){
+  let item = dairyCart.find(p => p.name === name);
+  if(!item) return;
+
+  item.qty += change;
+
+  if(item.qty <= 0){
+    dairyCart = dairyCart.filter(p => p.name !== name);
+  }
+
+  updateCart();
+}
+
+function updateCart(){
+  let html = "";
+  let count = 0;
+
+  dairyCart.forEach(item => {
+    count += item.qty;
+
+    html += `
+      <div class="cartItem">
+        <strong>${item.name}</strong>
+        <div>
+          <button onclick="changeQty('${item.name}',-1)">−</button>
+          ${item.qty}
+          <button onclick="changeQty('${item.name}',1)">+</button>
+          <button onclick="removeCartItem('${item.name}')">Remove</button>
+        </div>
+      </div>
+    `;
+  });
+
+  document.getElementById("cartItems").innerHTML =
+    html || "Your cart is empty.";
+
+  document.getElementById("cartCount").innerText = count;
+  document.getElementById("totalItems").innerText = count;
+}
+
+function removeCartItem(name){
+  dairyCart = dairyCart.filter(p => p.name !== name);
+  updateCart();
+}
+
+function sendCartWhatsApp(){
+  if(dairyCart.length === 0){
+    alert("Please add products to your cart first.");
+    return;
+  }
+
+  let message = "Hello Shree Shyam Dairy Farm! I want to order:\n\n";
+
+  dairyCart.forEach(item => {
+    message += item.name + " x " + item.qty + "\n";
+  });
+
+  message += "\nPlease confirm price and delivery.";
+
+  window.open(
+    "https://wa.me/918094032687?text=" +
+    encodeURIComponent(message),
+    "_blank"
+  );
+}
+</script>
 </body>
 
 </html>
