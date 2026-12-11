@@ -1084,6 +1084,115 @@
     }
 }
 
+
+        
+/* PREMIUM DAIRY PRODUCT CARDS */
+.cards {
+    display: grid !important;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px;
+    align-items: stretch;
+}
+
+.card {
+    width: 100% !important;
+    float: none !important;
+    border: 1px solid #e2d6b9;
+    border-radius: 20px !important;
+    overflow: hidden;
+    background: #fffdf6;
+    box-shadow: 0 8px 25px rgba(12, 70, 39, 0.10);
+    transition: transform .35s ease, box-shadow .35s ease;
+}
+
+.card:hover {
+    transform: translateY(-9px);
+    box-shadow: 0 18px 35px rgba(12, 70, 39, 0.20);
+}
+
+.card img {
+    width: 100%;
+    height: 230px !important;
+    object-fit: cover;
+    transition: transform .5s ease;
+}
+
+.card:hover img {
+    transform: scale(1.06);
+}
+
+.card .info {
+    padding: 20px 15px;
+}
+
+.card .info h3 {
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.card .info p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.card .order {
+    display: inline-block;
+    padding: 12px 22px;
+    border-radius: 30px;
+    background: #086039;
+    color: white;
+    font-size: 14px;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.card .order:hover {
+    background: #d9a441;
+    color: #123b24;
+    transform: scale(1.04);
+}
+
+/* TABLET */
+@media(max-width: 900px) {
+    .cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+    }
+}
+
+/* MOBILE */
+@media(max-width: 560px) {
+    .cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .card {
+        border-radius: 14px !important;
+    }
+
+    .card img {
+        height: 145px !important;
+    }
+
+    .card .info {
+        padding: 12px 9px;
+    }
+
+    .card .info h3 {
+        font-size: 16px;
+    }
+
+    .card .info p {
+        font-size: 12px;
+    }
+
+    .card .order {
+        padding: 10px 12px;
+        font-size: 12px;
+    }
+}
+
     </style>
 
     <script type="application/ld+json">
