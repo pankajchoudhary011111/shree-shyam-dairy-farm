@@ -2521,62 +2521,6 @@ onclick="document.getElementById('dairy-cart').scrollIntoView({behavior:'smooth'
 
 
     
-<!-- SHREE SHYAM DAIRY CART SECTION -->
-<section id="dairy-cart" style="padding:50px 15px;background:#f8f5e9;">
-  <div style="max-width:750px;margin:auto;background:white;padding:25px;border-radius:18px;">
-    <h2 style="text-align:center;color:#07502b;">🛒 Your Dairy Cart</h2>
-    <div id="cart-items">
-      <p>Abhi cart khaali hai. Products se Add to Cart karein.</p>
-    </div>
-    <h3>Order Details</h3>
-    <input id="cart-name" placeholder="Your Name" style="width:100%;padding:12px;margin:7px 0;">
-    <input id="cart-phone" placeholder="Mobile Number" maxlength="10" style="width:100%;padding:12px;margin:7px 0;">
-    <textarea id="cart-address" placeholder="Delivery Address" style="width:100%;padding:12px;margin:7px 0;"></textarea>
-    <button onclick="sendDairyOrder()" style="width:100%;padding:15px;background:#07502b;color:white;border:0;border-radius:10px;font-weight:bold;">
-      Send Order on WhatsApp
-    </button>
-  </div>
-</section>
-
-<script>
-const dairyCart = {};
-
-function addToCart(product) {
-  dairyCart[product] = (dairyCart[product] || 0) + 1;
-  renderDairyCart();
-}
-
-function renderDairyCart() {
-  const entries = Object.entries(dairyCart);
-  document.getElementById('floating-cart-count').textContent =
-    entries.reduce((sum, item) => sum + item[1], 0);
-
-  document.getElementById('cart-items').innerHTML = entries.length
-    ? entries.map(([name, qty]) =>
-      `<p><strong>${name}</strong> — ${qty}
-      <button onclick="dairyCart['${name}']--; if(dairyCart['${name}']<=0) delete dairyCart['${name}']; renderDairyCart()">−</button>
-      <button onclick="addToCart('${name}')">+</button></p>`
-    ).join('')
-    : '<p>Abhi cart khaali hai.</p>';
-}
-
-function sendDairyOrder() {
-  const name = document.getElementById('cart-name').value.trim();
-  const phone = document.getElementById('cart-phone').value.trim();
-  const address = document.getElementById('cart-address').value.trim();
-  const items = Object.entries(dairyCart);
-
-  if (!items.length) return alert('Pehle product add karein.');
-  if (!name || !/^[0-9]{10}$/.test(phone) || !address)
-    return alert('Naam, 10 digit mobile aur address bharein.');
-
-  let msg = 'Namaste Shree Shyam Dairy Farm! Order:%0A';
-  msg += items.map(([p,q]) => `${p} - Qty: ${q}`).join('%0A');
-  msg += `%0AName: ${encodeURIComponent(name)}%0AMobile: ${phone}%0AAddress: ${encodeURIComponent(address)}`;
-
-  window.open('https://wa.me/918094032687?text=' + msg, '_blank');
-}
-</script>
 
   </body>
 
