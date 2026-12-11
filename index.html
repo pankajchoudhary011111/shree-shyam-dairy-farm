@@ -1041,6 +1041,15 @@
 @media(max-width:850px){.detail-grid{grid-template-columns:repeat(2,1fr)}.steps-grid{grid-template-columns:repeat(2,1fr)}.order-wrap{grid-template-columns:1fr}.gallery-grid img{height:190px}}
 @media(max-width:560px){.addon-section{padding:48px 4%}.detail-grid,.gallery-grid,.stats-grid,.steps-grid{grid-template-columns:1fr}.gallery-grid img{height:230px}.smart-form{grid-template-columns:1fr}.smart-form .wide{grid-column:auto}.floating-contact{right:12px;bottom:12px}.floating-contact a{padding:12px 14px;font-size:13px}}
 
+
+        .dairy-tour-video {
+    width: 100%;
+    max-width: 900px;
+    display: block;
+    margin: 25px auto;
+    border-radius: 18px;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.18);
+}
     </style>
 
     <script type="application/ld+json">
@@ -1099,9 +1108,16 @@
 
     <section id="about">
         <div class="about">
-            <div class="reveal">
-                <img class="farm" src="assets/shree_shyam_realistic_dairy_tour.mp4" alt="Shree Shyam Dairy Farm in Sardarshahar Rajasthan">
-            </div>
+           <video
+    class="dairy-tour-video"
+    controls
+    playsinline
+    preload="metadata"
+    poster="assets/banner.jpeg"
+>
+    <source src="assets/your-dairy-video.mp4" type="video/mp4">
+    आपका ब्राउज़र वीडियो सपोर्ट नहीं करता।
+</video>
 
             <div class="reveal">
                 <div class="eyebrow">About Our Dairy</div>
